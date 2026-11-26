@@ -1,0 +1,38 @@
+plugins { id 'com.android.application' }
+
+// 정식 서명 키는 저장소 밖에 둔다: ~/.joybridge/keystore.properties  (없으면 디버그 키로 빌드)
+def ksFile = new File(System.getenv("JOYBRIDGE_KEYSTORE_PROPS") ?: "${System.getProperty('user.home')}/.joybridge/keystore.properties")
+def ks = new Properties()
+if (ksFile.exists()) ksFile.withInputStream { ks.load(it) }
+
+android {
+    namespace 'io.github.kakaka79da.joybridge'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'io.github.kakaka79da.joybridge'
+        minSdk 26
+        targetSdk 34
+        versionCode 310
+        versionName '3.1.0'
+    }
+    signingConfigs {
+        release {
+            if (ksFile.exists()) {
+                storeFile file(ks['storeFile'])
+                storePassword ks['storePassword']
+                keyAlias ks['keyAlias']
+                keyPassword ks['keyPassword']
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig ksFile.exists() ? signingConfigs.release : signingConfigs.debug
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

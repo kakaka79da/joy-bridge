@@ -1,0 +1,18 @@
+# 비밀값·개인 데이터 — 절대 올리지 않음
+.env
+*.jks
+*.keystore
+keystore.properties
+secrets/
+data/
+logs/
+.venv/
+# 빌드 결과
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+*.apk
+__pycache__/
+*.pyc
+.DS_Store

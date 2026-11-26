@@ -1,0 +1,34 @@
+# Joy Bridge server — Docker Compose
+#   1) cp .env.example .env
+#   2) docker compose run --rm setup          # 설정 마법사 (텔레그램 · AI · 답장 방식)
+#   3) .env 의 PUBLIC_URLS 에 휴대폰이 접속할 주소 적기 (예: http://192.168.0.10:8077/notify)
+#   4) docker compose up -d
+#   5) docker compose run --rm setup python scripts/app_setup_code.py   # 휴대폰 설정 코드 받기
+x-joy: &joy
+  build: .
+  image: joy-bridge-server:3
+  env_file: .env
+  restart: unless-stopped
+  volumes:
+    - ./.env:/app/.env
+    - ./data:/app/data
+    - ./secrets:/app/secrets
+
+services:
+  main:
+    <<: *joy
+    command: ["python", "-m", "assistant.main"]
+  ingest:
+    <<: *joy
+    command: ["uvicorn", "assistant.sources.ingest:app", "--host", "0.0.0.0", "--port", "8077", "--log-level", "warning"]
+    ports: ["8077:8077"]
+  bot:
+    <<: *joy
+    command: ["python", "-m", "assistant.bot"]
+  setup:
+    <<: *joy
+    restart: "no"
+    profiles: ["setup"]
+    stdin_open: true
+    tty: true
+    command: ["python", "scripts/configure.py"]

@@ -1,0 +1,9 @@
+# 개인 비서 서버 의존성
+python-dotenv==1.0.1
+requests==2.32.3
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+segno==1.6.1          # 설정 코드 QR (순수 파이썬)
+# Microsoft 365 메일(OAuth)을 쓸 때만 필요
+msal==1.31.0
