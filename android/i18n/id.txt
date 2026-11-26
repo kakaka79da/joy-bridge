@@ -1,0 +1,160 @@
+Gratis · Sumber terbuka
+Notifikasi Anda,⏎ke mana pun Anda mau.
+Meneruskan notifikasi KakaoTalk, SMS, dan aplikasi pesan ke Telegram atau server Anda sendiri. Tanpa iklan, tanpa batas waktu.
+Baru di sini? Tutorial (5 menit)
+Penerusan aktif
+Tujuan
+Kirim ke mana
+Satu saja cukup. Baru pertama kali? Mulai dengan Telegram — tidak perlu server.
+Langsung ke Telegram
+① Di Telegram buka @BotFather → /newbot⏎② Tempel token bot di bawah⏎③ Kirim pesan apa saja ke bot Anda, lalu ketuk ‘Cari chat ID’
+Token bot
+Ketuk cari di bawah
+Cari chat ID
+Webhook (lanjutan)
+Mengirim POST ke URL mana pun (n8n, Make, Home Assistant, server Anda). Placeholder: {{app_name}} {{sender}} {{text}} {{time}} {{package}}
+Header (satu per baris, Nama: nilai)
+Template isi
+Kembalikan ke bawaan
+Server Joy Bridge (asisten AI)
+Pasang server di komputer Anda sendiri, lalu AI akan meringkas dan membuat draf balasan. Tempel kode pengaturan dari server.
+Tempel kode pengaturan
+URL server (satu per baris, dicoba berurutan)
+Token
+Apa yang dikirim
+Aplikasi & aturan
+Pilih aplikasi
+Kata dikecualikan — jangan kirim jika ada (pisahkan dengan koma)
+kode verifikasi
+Kata wajib — kosong = semua, selain itu hanya yang memuatnya
+mis. rapat,tenggat
+Jam tenang (kirim tanpa suara)
+jam sampai
+jam
+Pengaturan sekali saja
+Izin
+① Izinkan akses notifikasi
+Jika diblokir sebagai ‘setelan terbatas’: Setelan → Aplikasi → Joy Bridge → ⋮ (kanan atas) → Izinkan setelan terbatas → coba ① lagi
+② Kecualikan dari pengoptimalan baterai
+Setel Joy Bridge ke ‘Tidak dibatasi’. Jika tidak, ponsel bisa menidurkan aplikasi dan notifikasi terlewat.
+Periksa
+Uji & riwayat
+Simpan & kirim uji
+50 pengiriman terakhir
+Ekspor pengaturan (papan klip)
+Impor pengaturan (papan klip)
+Contoh
+Cara orang memakainya
+Jangan lewatkan pesan keluarga
+Telegram aktif → aplikasi: KakaoTalk → kata wajib: Ibu,Ayah. Baca di laptop saat rapat.
+SMS ponsel kantor ke ponsel pribadi
+Pasang di ponsel kantor → Telegram aktif → aplikasi: Pesan. Tetap terima SMS walau ponsel ditinggal di rumah.
+Hubungkan asisten AI
+Pasang server → tempel kode pengaturan. AI meringkas email dan obrolan serta membuat draf balasan di Telegram.
+Pembuat · Dukungan
+Oleh mkang · Lisensi MIT · versi 
+Jika ini membantu, traktir saya kopi. Dukungan dipakai untuk pemeliharaan aplikasi dan server, perangkat keras, panduan, dan proyek.
+KakaoPay (Korea)
+Kontak
+Kode sumber · Kebijakan privasi
+Dukungan bersifat sukarela, bukan pembelian atau langganan. Aplikasi ini tidak pernah mengirim notifikasi Anda ke pengembang.
+Akses notifikasi diizinkan
+Perlu akses notifikasi → langkah 03
+Belum ada tujuan → langkah 01
+Mengirim ke: 
+Belum ada aplikasi → langkah 02
+Aplikasi: 
+Terakhir: 
+belum ada
+Menunggu: 
+Belum ada aplikasi yang dipilih.
+Masukkan token bot terlebih dahulu
+Mencari…
+Chat ID
+Ditemukan
+Chat ID 
+ sudah diisi. Kirim uji coba.
+Kode pengaturan
+Pengaturan server diterapkan
+Mengirim…
+Hasil uji
+Pengiriman terbaru
+Diekspor
+Pengaturan disalin ke papan klip.⏎⚠ Berisi rahasia seperti token bot. Jangan bagikan.
+Impor
+Pengaturan diimpor
+Aplikasi yang diteruskan  (★ populer)
+Batal
+Papan klip kosong.
+Bukan kode pengaturan. Salin kode yang diawali 'JOYBRIDGE1:'.
+Kode pengaturan tidak terbaca.
+Bukan file pengaturan Joy Bridge.
+Pengaturan tidak terbaca.
+Uji koneksi. Kalau Anda melihat ini, berarti berhasil!
+Tidak ada tujuan aktif. Aktifkan satu di langkah 01.
+Telegram
+Webhook
+Server
+terkirim
+token bot salah
+chat ID salah, atau Anda belum mengirim pesan ke bot
+tidak ada koneksi
+terkirim → 
+token salah — ambil kode pengaturan baru
+server tidak terjangkau
+Token bot salah.
+Bot ini dipakai program lain. Buat bot baru khusus untuk Joy Bridge.
+Periksa koneksi internet Anda.
+Pesan tidak ditemukan. Kirim apa saja ke bot Anda di Telegram, lalu coba lagi.
+Belum ada catatan.
+Lewati
+Kembali
+Tutorial · 
+Mulai
+Berikutnya
+Jembatan untuk⏎notifikasi Anda.
+Menyalin notifikasi di ponsel Anda ke Telegram atau server Anda sendiri.
+KakaoTalk · SMS
+Telegram · server Anda
+Waktu
+Sekitar 5 menit
+Yang dibutuhkan
+Telegram (tempat Anda membacanya)
+Biaya
+Gratis · tanpa iklan · tanpa batas
+Notifikasi hanya dikirim ke tempat yang Anda pilih. Tidak ada yang dikirim ke pengembang.
+Buat bot Telegram⏎milik Anda.
+Ini kotak surat untuk notifikasi Anda. Cukup sekali.
+Buka @BotFather dengan tombol di bawah
+Kirim /newbot
+Pilih nama, lalu username yang diakhiri ‘bot’⏎mis. rumahku_info_bot
+Tekan lama token 123456789:AA… lalu salin
+Buka @BotFather
+⚠ Token itu seperti kata sandi. Jangan pernah dibagikan.
+Tempel token,⏎biarkan ia menemukan Anda.
+Di layar pengaturan, bagian ‘01 · Tujuan’.
+Tempel token ke ‘Token bot’
+Di Telegram buka bot baru Anda lalu ketuk Mulai atau kirim apa saja
+Kembali ke sini, ketuk ‘Cari chat ID’ → terisi otomatis
+Jika tidak ketemu, ulangi ② dan coba lagi beberapa detik kemudian.
+Pilih⏎aplikasinya.
+Bagian ‘02 · Aplikasi & aturan’. KakaoTalk dan SMS aktif secara bawaan.
+‘Pilih aplikasi’ → centang yang populer ★
+Kata dikecualikan: kode verifikasi dan iklan sudah tersaring
+Kata wajib: hanya teruskan jika memuatnya⏎mis. Ibu,Ayah,bos
+Pakai ‘Jam tenang’ untuk menerima tanpa suara di malam hari
+Izinkan dua⏎izin.
+Ponsel harus mengizinkan Joy Bridge membaca notifikasi. Lakukan di sini.
+① Akses notifikasi → aktifkan Joy Bridge
+Diblokir sebagai ‘setelan terbatas’?⏎Setelan → Aplikasi → Joy Bridge → ⋮ → ‘Izinkan setelan terbatas’ → coba ① lagi
+Setel Joy Bridge ke ‘Tidak dibatasi’, atau ponsel bisa menidurkannya.
+Satu uji coba,⏎selesai.
+Ketuk ‘Simpan & kirim uji’ di bagian ‘04 · Periksa’.
+Kirim uji
+beberapa detik
+Sampai di Telegram ✓
+Kalau sudah sampai, selesai. Obrolan baru akan muncul juga di Telegram.
+Tidak ada? Lihat alasannya di ‘Pengiriman terbaru’.
+Mau ringkasan AI dan draf balasan? Pasang server gratis (lihat GitHub).
+Panduan instalasi server
+Buka lagi kapan saja dari ‘Tutorial’ di bagian atas pengaturan.

@@ -1,0 +1,160 @@
+Gratis · Código abierto
+Tus notificaciones,⏎donde tú quieras.
+Reenvía notificaciones de KakaoTalk, SMS y mensajería a Telegram o a tu propio servidor. Sin anuncios ni límites de tiempo.
+¿Eres nuevo? Tutorial (5 min)
+Reenvío activado
+Destino
+A dónde enviar
+Con uno basta. ¿Primera vez? Empieza con Telegram — no necesitas servidor.
+Directo a Telegram
+① En Telegram abre @BotFather → /newbot⏎② Pega abajo el token del bot⏎③ Envía cualquier mensaje a tu bot y toca ‘Buscar chat ID’
+Token del bot
+Toca buscar abajo
+Buscar chat ID
+Webhook (avanzado)
+Hace POST a cualquier URL (n8n, Make, Home Assistant, tu servidor). Marcadores: {{app_name}} {{sender}} {{text}} {{time}} {{package}}
+Cabeceras (una por línea, Nombre: valor)
+Plantilla del cuerpo
+Restablecer
+Servidor Joy Bridge (asistente IA)
+Instala el servidor en tu propio ordenador y la IA resumirá y redactará respuestas. Pega el código de configuración del servidor.
+Pegar código de configuración
+URLs del servidor (una por línea, en orden)
+Token
+Qué enviar
+Apps y reglas
+Elegir apps
+Palabras excluidas — no enviar si aparecen (separadas por comas)
+código de verificación
+Palabras incluidas — vacío = todo; si no, solo con estas
+p. ej. reunión,plazo
+Horas de silencio (enviar sin sonido)
+h a
+h
+Configuración única
+Permisos
+① Permitir acceso a notificaciones
+Si aparece ‘ajuste restringido’: Ajustes → Aplicaciones → Joy Bridge → ⋮ (arriba a la derecha) → Permitir ajustes restringidos → vuelve a ①
+② Excluir de la optimización de batería
+Pon Joy Bridge en ‘Sin restricciones’. Si no, el teléfono puede dormir la app y perder notificaciones.
+Comprobar
+Prueba e historial
+Guardar y enviar prueba
+Últimos 50 envíos
+Exportar ajustes (portapapeles)
+Importar ajustes (portapapeles)
+Ejemplos
+Cómo se usa
+No te pierdas los mensajes de la familia
+Telegram activado → app: KakaoTalk → incluir: Mamá,Papá. Míralos en el portátil durante las reuniones.
+SMS del móvil del trabajo a tu móvil
+Instálala en el móvil del trabajo → Telegram activado → app: Mensajes. Recibe los SMS aunque lo dejes en casa.
+Conectar un asistente IA
+Instala el servidor → pega el código. La IA resume correos y chats y redacta respuestas en Telegram.
+Autor · Apoyo
+Por mkang · Licencia MIT · versión 
+Si te ha ayudado, invítame a un café. El apoyo se destina al mantenimiento de la app y del servidor, hardware, manuales y al proyecto.
+KakaoPay (Corea)
+Contacto
+Código fuente · Política de privacidad
+El apoyo es voluntario y no es una compra ni una suscripción. Esta app nunca envía tus notificaciones al desarrollador.
+Acceso a notificaciones concedido
+Falta acceso a notificaciones → paso 03
+Sin destino → paso 01
+Enviando a: 
+Sin apps elegidas → paso 02
+Apps: 
+Último: 
+ninguno aún
+En espera: 
+No hay apps elegidas.
+Primero introduce el token del bot
+Buscando…
+Chat ID
+Encontrado
+Chat ID 
+ rellenado. Envía una prueba.
+Código de configuración
+Ajustes del servidor aplicados
+Enviando…
+Resultado de la prueba
+Envíos recientes
+Exportado
+Ajustes copiados al portapapeles.⏎⚠ Contienen secretos como el token del bot. No los compartas.
+Importar
+Ajustes importados
+Apps que reenviar  (★ populares)
+Cancelar
+El portapapeles está vacío.
+No es un código de configuración. Copia el código que empieza por 'JOYBRIDGE1:'.
+No se pudo leer el código de configuración.
+No es un archivo de ajustes de Joy Bridge.
+No se pudieron leer los ajustes.
+Prueba de conexión. Si ves esto, ¡funciona!
+No hay ningún destino activo. Activa uno en el paso 01.
+Telegram
+Webhook
+Servidor
+enviado
+token del bot incorrecto
+chat ID incorrecto, o no has escrito al bot
+sin conexión
+enviado → 
+token incorrecto — obtén un nuevo código
+no se puede contactar con el servidor
+Token del bot incorrecto.
+Otro programa usa este bot. Crea un bot nuevo solo para Joy Bridge.
+Comprueba tu conexión a internet.
+No hay mensajes. Escribe cualquier cosa a tu bot en Telegram y vuelve a intentarlo.
+Aún no hay registros.
+Omitir
+Atrás
+Tutorial · 
+Empezar
+Siguiente
+Un puente para tus⏎notificaciones.
+Copia las notificaciones de tu teléfono a Telegram o a tu propio servidor.
+KakaoTalk · SMS
+Telegram · tu servidor
+Tiempo
+Unos 5 minutos
+Necesitas
+Telegram (donde las leerás)
+Coste
+Gratis · sin anuncios · sin límite
+Tus notificaciones solo van a donde tú elijas. No se envía nada al desarrollador.
+Crea tu propio⏎bot de Telegram.
+Es tu buzón para las notificaciones. Solo una vez.
+Abre @BotFather con el botón de abajo
+Envía /newbot
+Elige un nombre y luego un usuario que termine en ‘bot’⏎p. ej. micasa_alerta_bot
+Mantén pulsado el token 123456789:AA… y cópialo
+Abrir @BotFather
+⚠ El token es como una contraseña. Nunca lo compartas.
+Pega el token⏎y deja que te encuentre.
+En la pantalla de ajustes, sección ‘01 · Destino’.
+Pega el token en ‘Token del bot’
+En Telegram abre tu bot nuevo y toca Iniciar o envía algo
+Vuelve aquí y toca ‘Buscar chat ID’ → se rellena solo
+Si no te encuentra, repite ② y prueba de nuevo en unos segundos.
+Elige qué⏎apps.
+Sección ‘02 · Apps y reglas’. KakaoTalk y SMS vienen activados.
+‘Elegir apps’ → marca las populares con ★
+Palabras excluidas: los códigos de verificación y anuncios ya se filtran
+Palabras incluidas: solo reenvía si aparecen⏎p. ej. Mamá,Papá,jefe
+Usa ‘Horas de silencio’ para recibir sin sonido por la noche
+Permite dos⏎permisos.
+El teléfono debe permitir que Joy Bridge lea notificaciones. Hazlo aquí mismo.
+① Acceso a notificaciones → activa Joy Bridge
+¿Bloqueado como ‘ajuste restringido’?⏎Ajustes → Aplicaciones → Joy Bridge → ⋮ → ‘Permitir ajustes restringidos’ → vuelve a ①
+Pon Joy Bridge en ‘Sin restricciones’ o el teléfono puede dormirla.
+Una prueba⏎y listo.
+Toca ‘Guardar y enviar prueba’ en la sección ‘04 · Comprobar’.
+Enviar prueba
+unos segundos
+Llega a Telegram ✓
+Si llegó, ya está. Los chats nuevos también aparecerán en Telegram.
+¿Nada? Mira el motivo en ‘Envíos recientes’.
+¿Quieres resúmenes IA y borradores de respuesta? Instala el servidor gratuito (ver GitHub).
+Guía de instalación del servidor
+Vuelve a abrir esto cuando quieras desde ‘Tutorial’ arriba en los ajustes.

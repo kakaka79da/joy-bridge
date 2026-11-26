@@ -1,3 +1,5 @@
+<p align="center"><sub>🌐 <b>한국어</b> · <a href="#english">English</a> · <a href="docs/i18n/README.ja.md">日本語</a> · <a href="docs/i18n/README.zh-CN.md">简体中文</a> · <a href="docs/i18n/README.zh-TW.md">繁體中文</a> · <a href="docs/i18n/README.es.md">Español</a> · <a href="docs/i18n/README.fr.md">Français</a> · <a href="docs/i18n/README.de.md">Deutsch</a> · <a href="docs/i18n/README.pt-BR.md">Português</a> · <a href="docs/i18n/README.ru.md">Русский</a> · <a href="docs/i18n/README.ar.md">العربية</a> · <a href="docs/i18n/README.he.md">עברית</a> · <a href="docs/i18n/README.vi.md">Tiếng Việt</a> · <a href="docs/i18n/README.id.md">Bahasa Indonesia</a></sub></p>
+
 <p align="center">
   <img src="docs/icon.svg" width="112" alt="Joy Bridge">
 </p>
@@ -26,6 +28,7 @@
 - **광고 없음 · 기간 제한 없음 · 무료.** 유료 자동화 앱(MacroDroid 등)의 "알림 전달" 기능을 대신합니다.
 - 받은 알림은 **내가 정한 곳으로만** 갑니다. 제작자 서버로는 아무것도 가지 않습니다.
 - 앱 안에 **5분 따라하기(튜토리얼)** 가 들어 있습니다.
+- **14개 언어** — 한국어 · English · 日本語 · 简体/繁體中文 · Español · Français · Deutsch · Português · Русский · العربية · עברית · Tiếng Việt · Bahasa Indonesia. 휴대폰 언어를 자동으로 따르며, 아랍어·히브리어는 화면이 오른쪽→왼쪽으로 바뀝니다. Android 13+ 는 설정 → 앱 → Joy Bridge → 언어 에서 따로 고를 수도 있습니다.
 
 | 구성 | 누구에게 | 필요한 것 |
 |---|---|---|
@@ -81,13 +84,13 @@ bash install.sh          # 질문에 답하면 끝 — 마지막에 휴대폰용
 - AI: Gemini(무료 키) 또는 **내 컴퓨터의 로컬 LLM**(Ollama 등 OpenAI 호환). 로컬은 **4B 이상** 모델을 권장합니다 (1~2B는 답장 품질이 낮음).
 - **메일 발송은 절대 자동으로 하지 않습니다.** 사람이 확인 코드를 직접 말해야만 보냅니다.
 
-자세한 설치 · 도커 · Hermes/OpenClaw/MCP 연결 · 보안 구조 → **[docs/SERVER.md](docs/SERVER.md)**
+자세한 설치 · 도커 · Hermes/OpenClaw/MCP 연결 · 보안 구조 → **[docs/SERVER.md](docs/SERVER.md)** · [English](docs/SERVER.en.md)
 
 ---
 
 ## 3. 아이폰
 
-iOS는 다른 앱의 알림을 읽을 수 없어서 **카카오톡은 불가**합니다. 대신 **단축어 자동화**로 문자(iMessage/SMS)와 메일을 텔레그램이나 Joy 서버로 보낼 수 있습니다 → **[apple/README.md](apple/README.md)**
+iOS는 다른 앱의 알림을 읽을 수 없어서 **카카오톡은 불가**합니다. 대신 **단축어 자동화**로 문자(iMessage/SMS)와 메일을 텔레그램이나 Joy 서버로 보낼 수 있습니다 → **[apple/README.md](apple/README.md)** · [English](apple/README.en.md)
 
 ---
 
@@ -122,11 +125,11 @@ cd android && ./gradlew assembleRelease     # JDK 17 필요
 <a id="english"></a>
 ## English
 
-**Joy Bridge** forwards Android notifications (KakaoTalk, SMS, Telegram, LINE, WhatsApp, Slack…) to **Telegram**, any **webhook**, or your own **Joy Bridge server** — free, no ads, no time limits.
+**Joy Bridge** (app in 14 languages, incl. right-to-left Arabic and Hebrew) forwards Android notifications (KakaoTalk, SMS, Telegram, LINE, WhatsApp, Slack…) to **Telegram**, any **webhook**, or your own **Joy Bridge server** — free, no ads, no time limits.
 
 - **App only:** install the APK from [Releases](https://github.com/kakaka79da/joy-bridge/releases/latest), follow the built-in 5-minute tutorial (create a bot with @BotFather → paste token → find chat ID → choose apps → allow notification access → send a test).
-- **AI server (optional):** `cd server && bash install.sh` on a Raspberry Pi, Linux, macOS or Docker. It collects mail (IMAP) and phone notifications, classifies them, extracts schedules and drafts replies with Gemini or a local LLM (4B+ recommended). Works with **Hermes, OpenClaw and MCP** agents. Mail is **never** sent without a one-time code that only the human receives. See [docs/SERVER.md](docs/SERVER.md).
-- **iPhone:** iOS can't read other apps' notifications (no KakaoTalk), but Shortcuts automations can forward Messages and Mail — see [apple/README.md](apple/README.md).
+- **AI server (optional):** `cd server && bash install.sh` on a Raspberry Pi, Linux, macOS or Docker. It collects mail (IMAP) and phone notifications, classifies them, extracts schedules and drafts replies with Gemini or a local LLM (4B+ recommended). Works with **Hermes, OpenClaw and MCP** agents. Mail is **never** sent without a one-time code that only the human receives. See [docs/SERVER.en.md](docs/SERVER.en.md).
+- **iPhone:** iOS can't read other apps' notifications (no KakaoTalk), but Shortcuts automations can forward Messages and Mail — see [apple/README.en.md](apple/README.en.md).
 - **Privacy:** nothing is sent to the developer. See [PRIVACY.md](PRIVACY.md).
 
 Made by **mkang** · MIT License · kakakaminho@gmail.com · Support: [Ko-fi](https://ko-fi.com/aurum428) · [PayPal.Me](https://paypal.me/aurum428) (voluntary, not a purchase or subscription).

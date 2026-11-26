@@ -29,6 +29,7 @@ public class Tutorial extends Activity {
     @Override
     protected void onCreate(Bundle b) {
         super.onCreate(b);
+        L.init(this);
         ui = new Ui(this);
         getWindow().setStatusBarColor(Ui.PAPER);
         getWindow().getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR);
@@ -67,9 +68,9 @@ public class Tutorial extends Activity {
         prev = ui.ghost(L.t("이전", "Back"), v -> go(step - 1));
         next = ui.primary("", v -> { if (step == PAGES - 1) done(); else go(step + 1); });
         LinearLayout.LayoutParams lp1 = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
-        lp1.setMargins(0, 0, ui.dp(5), 0);
+        lp1.setMarginEnd(ui.dp(5));
         LinearLayout.LayoutParams lp2 = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 2);
-        lp2.setMargins(ui.dp(5), 0, 0, 0);
+        lp2.setMarginStart(ui.dp(5));
         nav.addView(prev, lp1);
         nav.addView(next, lp2);
         root.addView(nav);
@@ -95,7 +96,7 @@ public class Tutorial extends Activity {
             View bar = new View(this);
             bar.setBackgroundColor(i <= step ? Ui.RED : Ui.RULE);
             LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, ui.dp(3), 1);
-            lp.setMargins(i == 0 ? 0 : ui.dp(3), 0, 0, 0);
+            lp.setMarginStart(i == 0 ? 0 : ui.dp(3));
             progress.addView(bar, lp);
         }
         prev.setVisibility(step == 0 ? View.INVISIBLE : View.VISIBLE);

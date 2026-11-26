@@ -1,0 +1,160 @@
+Grátis · Código aberto
+Suas notificações,⏎onde você quiser.
+Encaminha notificações do KakaoTalk, SMS e mensageiros para o Telegram ou seu próprio servidor. Sem anúncios, sem limite de tempo.
+Primeira vez? Tutorial (5 min)
+Encaminhamento ligado
+Destino
+Para onde enviar
+Um basta. Primeira vez? Comece pelo Telegram — não precisa de servidor.
+Direto para o Telegram
+① No Telegram, abra @BotFather → /newbot⏎② Cole o token do bot abaixo⏎③ Envie qualquer mensagem ao seu bot e toque em ‘Encontrar chat ID’
+Token do bot
+Toque em encontrar abaixo
+Encontrar chat ID
+Webhook (avançado)
+Faz POST para qualquer URL (n8n, Make, Home Assistant, seu servidor). Marcadores: {{app_name}} {{sender}} {{text}} {{time}} {{package}}
+Cabeçalhos (um por linha, Nome: valor)
+Modelo do corpo
+Restaurar padrão
+Servidor Joy Bridge (assistente de IA)
+Instale o servidor no seu computador e a IA vai resumir e rascunhar respostas. Cole o código de configuração do servidor.
+Colar código de configuração
+URLs do servidor (uma por linha, em ordem)
+Token
+O que enviar
+Apps e regras
+Escolher apps
+Palavras excluídas — não enviar se aparecerem (separadas por vírgula)
+código de verificação
+Palavras incluídas — vazio = tudo; senão, só com estas
+ex.: reunião,prazo
+Horário silencioso (enviar sem som)
+h às
+h
+Configuração única
+Permissões
+① Permitir acesso às notificações
+Se bloqueado como ‘configuração restrita’: Configurações → Apps → Joy Bridge → ⋮ (canto superior) → Permitir configurações restritas → tente ① de novo
+② Remover da otimização de bateria
+Deixe o Joy Bridge como ‘Sem restrições’. Senão o celular pode adormecer o app e perder notificações.
+Verificar
+Teste e histórico
+Salvar e enviar teste
+Últimos 50 envios
+Exportar configurações (área de transferência)
+Importar configurações (área de transferência)
+Exemplos
+Como as pessoas usam
+Não perca mensagens da família
+Telegram ligado → app: KakaoTalk → incluir: Mãe,Pai. Veja no notebook durante reuniões.
+SMS do celular do trabalho no seu celular
+Instale no celular do trabalho → Telegram ligado → app: Mensagens. Receba SMS mesmo deixando-o em casa.
+Conectar um assistente de IA
+Instale o servidor → cole o código. A IA resume e-mails e conversas e rascunha respostas no Telegram.
+Feito por · Apoio
+Por mkang · Licença MIT · versão 
+Se isto ajudou, me pague um café. O apoio vai para manutenção do app e do servidor, hardware, manuais e o projeto.
+KakaoPay (Coreia)
+Contato
+Código-fonte · Política de privacidade
+O apoio é voluntário e não é compra nem assinatura. Este app nunca envia suas notificações ao desenvolvedor.
+Acesso às notificações concedido
+Precisa de acesso às notificações → etapa 03
+Sem destino → etapa 01
+Enviando para: 
+Nenhum app escolhido → etapa 02
+Apps: 
+Último: 
+nenhum ainda
+Aguardando: 
+Nenhum app escolhido.
+Digite primeiro o token do bot
+Procurando…
+Chat ID
+Encontrado
+Chat ID 
+ preenchido. Envie um teste.
+Código de configuração
+Configurações do servidor aplicadas
+Enviando…
+Resultado do teste
+Envios recentes
+Exportado
+Configurações copiadas.⏎⚠ Contêm segredos como o token do bot. Não compartilhe.
+Importar
+Configurações importadas
+Apps para encaminhar  (★ populares)
+Cancelar
+A área de transferência está vazia.
+Não é um código de configuração. Copie o código que começa com 'JOYBRIDGE1:'.
+Não foi possível ler o código de configuração.
+Não é um arquivo de configurações do Joy Bridge.
+Não foi possível ler as configurações.
+Teste de conexão. Se você está vendo isto, funciona!
+Nenhum destino ligado. Ligue um na etapa 01.
+Telegram
+Webhook
+Servidor
+enviado
+token do bot errado
+chat ID errado, ou você não mandou mensagem ao bot
+sem conexão
+enviado → 
+token errado — pegue um novo código
+não foi possível acessar o servidor
+Token do bot errado.
+Outro programa está usando este bot. Crie um bot só para o Joy Bridge.
+Verifique sua conexão com a internet.
+Nenhuma mensagem encontrada. Mande qualquer coisa ao seu bot no Telegram e tente de novo.
+Ainda não há registros.
+Pular
+Voltar
+Tutorial · 
+Começar
+Próximo
+Uma ponte para suas⏎notificações.
+Copia as notificações do seu celular para o Telegram ou seu próprio servidor.
+KakaoTalk · SMS
+Telegram · seu servidor
+Tempo
+Cerca de 5 minutos
+Você precisa de
+Telegram (onde você vai ler)
+Custo
+Grátis · sem anúncios · sem limite
+Suas notificações vão só para onde você escolher. Nada é enviado ao desenvolvedor.
+Crie seu próprio⏎bot do Telegram.
+É a sua caixa de correio para notificações. Só uma vez.
+Abra @BotFather pelo botão abaixo
+Envie /newbot
+Escolha um nome e depois um usuário terminado em ‘bot’⏎ex.: minhacasa_alerta_bot
+Toque e segure o token 123456789:AA… e copie
+Abrir @BotFather
+⚠ O token é como uma senha. Nunca compartilhe.
+Cole o token⏎e deixe que ele te encontre.
+Na tela de configurações, seção ‘01 · Destino’.
+Cole o token em ‘Token do bot’
+No Telegram, abra seu novo bot e toque em Iniciar ou envie algo
+Volte aqui e toque em ‘Encontrar chat ID’ → é preenchido sozinho
+Se não encontrar, repita ② e tente de novo em alguns segundos.
+Escolha quais⏎apps.
+Seção ‘02 · Apps e regras’. KakaoTalk e SMS vêm ligados.
+‘Escolher apps’ → marque os populares com ★
+Palavras excluídas: códigos de verificação e anúncios já são filtrados
+Palavras incluídas: só encaminha se aparecerem⏎ex.: Mãe,Pai,chefe
+Use ‘Horário silencioso’ para receber sem som à noite
+Permita duas⏎permissões.
+O celular precisa permitir que o Joy Bridge leia notificações. Faça aqui mesmo.
+① Acesso às notificações → ative o Joy Bridge
+Bloqueado como ‘configuração restrita’?⏎Configurações → Apps → Joy Bridge → ⋮ → ‘Permitir configurações restritas’ → tente ① de novo
+Deixe o Joy Bridge como ‘Sem restrições’, senão o celular pode adormecê-lo.
+Um teste⏎e pronto.
+Toque em ‘Salvar e enviar teste’ na seção ‘04 · Verificar’.
+Enviar teste
+alguns segundos
+Chega no Telegram ✓
+Chegou? Está pronto. Novas conversas também vão aparecer no Telegram.
+Nada? Veja o motivo em ‘Envios recentes’.
+Quer resumos de IA e rascunhos de resposta? Instale o servidor grátis (veja o GitHub).
+Guia de instalação do servidor
+Abra isto de novo quando quiser em ‘Tutorial’, no topo das configurações.

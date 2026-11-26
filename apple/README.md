@@ -1,3 +1,5 @@
+**한국어** | [English](README.en.md)
+
 # Joy Bridge for iPhone — 단축어로 만들기
 
 iPhone에는 별도 앱을 설치하지 않습니다. 기본 앱 **단축어(Shortcuts)** 의 **자동화** 기능으로 같은 일을 합니다.

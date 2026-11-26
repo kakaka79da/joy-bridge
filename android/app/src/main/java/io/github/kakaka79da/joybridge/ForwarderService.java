@@ -29,6 +29,12 @@ public class ForwarderService extends NotificationListenerService {
     };
 
     @Override
+    public void onCreate() {
+        super.onCreate();
+        L.init(this);
+    }
+
+    @Override
     public void onNotificationPosted(StatusBarNotification sbn) {
         String pkg = sbn.getPackageName();
         if (pkg == null || pkg.equals(getPackageName())) return;

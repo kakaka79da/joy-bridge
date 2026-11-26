@@ -1,3 +1,5 @@
+**한국어** | [English](SERVER.en.md)
+
 # Joy Bridge 서버 — AI 비서
 
 휴대폰 알림(앱)과 메일(IMAP)을 모아 AI가 정리해 텔레그램으로 알려 주는 서버입니다.
