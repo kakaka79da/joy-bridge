@@ -1,0 +1,182 @@
+t_2a9a34ab	Gratuit · Open source
+t_681910ba	Vos notifications,⏎là où vous voulez.
+t_a23b4d20	Transfère les notifications de KakaoTalk, des SMS et des messageries vers Telegram ou votre propre serveur. Sans pub, sans limite de durée.
+t_1d7e820b	Nouveau ? Tutoriel (5 min)
+t_ffbfc071	Transfert activé
+t_b85ab17d	Destination
+t_cf1d275d	Où envoyer
+t_5e34e14a	Une seule suffit. Débutant ? Commencez par Telegram — aucun serveur requis.
+t_4867e6b9	Directement vers Telegram
+t_2fb083a9	① Dans Telegram, ouvrez @BotFather → /newbot⏎② Collez le jeton du bot ci-dessous⏎③ Envoyez un message à votre bot, puis touchez « Trouver le chat ID »
+t_99382a10	Jeton du bot
+t_8d612e97	Touchez « trouver » ci-dessous
+t_ce747fa3	Trouver le chat ID
+t_871def9f	Webhook (avancé)
+t_aa562900	Envoie un POST vers n’importe quelle URL (n8n, Make, Home Assistant, votre serveur). Variables : {{app_name}} {{sender}} {{text}} {{time}} {{package}}
+t_1025a02b	En-têtes (un par ligne, Nom: valeur)
+t_128198ba	Modèle du corps
+t_0dc541d5	Rétablir par défaut
+t_40bc912f	Serveur Joy Bridge (assistant IA)
+t_0433f811	Installez le serveur sur votre ordinateur : l’IA résumera et rédigera des réponses. Collez le code de configuration du serveur.
+t_047b5eae	Coller le code de configuration
+t_b02795fb	URL du serveur (une par ligne, essayées dans l’ordre)
+t_9ef68e3f	Jeton
+t_154e1e32	Quoi envoyer
+t_0c59106c	Applis et règles
+t_192cacf9	Choisir les applis
+t_47501836	Mots exclus — ne pas envoyer s’ils apparaissent (séparés par des virgules)
+t_93a3b481	code de vérification
+t_cb29c0de	Mots inclus — vide = tout, sinon seulement ceux-ci
+t_e63355bd	ex. réunion,échéance
+t_a6bd9e1e	Heures calmes (envoi silencieux)
+t_71c5862b	h à
+t_916b06e7	h
+t_b6eb55c8	Réglage unique
+t_ab7143b8	Autorisations
+t_5060dfd3	① Autoriser l’accès aux notifications
+t_6f65d1ca	Si bloqué comme « paramètre restreint » : Paramètres → Applis → Joy Bridge → ⋮ (en haut à droite) → Autoriser les paramètres restreints → refaire ①
+t_6632933b	② Exclure de l’optimisation de la batterie
+t_370fd275	Réglez Joy Bridge sur « Non restreinte ». Sinon le téléphone peut l’endormir et rater des notifications.
+t_fd4f8317	Vérifier
+t_1cf913e3	Test et historique
+t_7291d041	Enregistrer et envoyer un test
+t_86a89067	50 derniers envois
+t_ab10df8b	Exporter les réglages (presse-papiers)
+t_6f080975	Importer les réglages (presse-papiers)
+t_82a6cf13	Exemples
+t_75d5db7a	Comment l’utiliser
+t_4302ea6b	Ne ratez plus les messages de la famille
+t_55172676	Telegram activé → appli : KakaoTalk → inclure : Maman,Papa. Lisez-les sur l’ordinateur pendant les réunions.
+t_6729f78c	Les SMS du téléphone pro vers le vôtre
+t_63ac8e42	Installez sur le téléphone pro → Telegram activé → appli : Messages. Recevez les SMS même s’il reste à la maison.
+t_23e55a96	Connecter un assistant IA
+t_705bd2ac	Installez le serveur → collez le code. L’IA résume e-mails et discussions et rédige des réponses dans Telegram.
+t_a1efe945	Auteur · Soutien
+t_da772391	Par mkang · Licence MIT · version 
+t_645c49ef	Si cela vous a aidé, offrez-moi un café. Le soutien sert à l’entretien de l’appli et du serveur, au matériel, aux manuels et au projet.
+t_f9a12753	KakaoPay (Corée)
+t_83dfdfa4	Contact
+t_558f85a1	Code source · Politique de confidentialité
+t_fcbdeb27	Le soutien est volontaire et n’est ni un achat ni un abonnement. Cette appli n’envoie jamais vos notifications au développeur.
+t_5a17fb51	Accès aux notifications accordé
+t_6e9bff9f	Accès aux notifications requis → étape 03
+t_34d8cb6d	Aucune destination → étape 01
+t_a61e492b	Envoi vers : 
+t_022a5f43	Aucune appli choisie → étape 02
+t_af5b1081	Applis : 
+t_59bf0406	Dernier : 
+t_0a6111dd	aucun pour l’instant
+t_7e6268cd	En attente : 
+t_470d0c03	Aucune appli choisie.
+t_6cdb967c	Saisissez d’abord le jeton du bot
+t_16a69772	Recherche…
+t_246063be	Chat ID
+t_914ff472	Trouvé
+t_c59131ad	Chat ID 
+t_2c2cdac0	 renseigné. Envoyez un test.
+t_ada53c71	Code de configuration
+t_386534ec	Réglages du serveur appliqués
+t_1c9d89f5	Envoi…
+t_180fe928	Résultat du test
+t_96a90d10	Envois récents
+t_0b03f2c9	Exporté
+t_757c15a0	Réglages copiés dans le presse-papiers.⏎⚠ Ils contiennent des secrets comme le jeton du bot. Ne les partagez pas.
+t_9ae2cb2b	Importer
+t_b7e23c43	Réglages importés
+t_b7959dac	Applis à transférer  (★ populaires)
+t_51bac044	Annuler
+t_b8315d6c	Le presse-papiers est vide.
+t_73b387e1	Ce n’est pas un code de configuration. Copiez le code commençant par 'JOYBRIDGE1:'.
+t_d37c72f7	Impossible de lire le code de configuration.
+t_86e9f940	Ce n’est pas un fichier de réglages Joy Bridge.
+t_d0937175	Impossible de lire les réglages.
+t_fd3109b1	Test de connexion. Si vous voyez ceci, ça marche !
+t_03ea311d	Aucune destination activée. Activez-en une à l’étape 01.
+t_fd45428c	Telegram
+t_45c92eca	Webhook
+t_5dc1d0c0	Serveur
+t_bac42aa9	envoyé
+t_621d2db2	jeton du bot incorrect
+t_0b589101	chat ID incorrect, ou vous n’avez pas écrit au bot
+t_ed46f7d2	pas de connexion
+t_dc0034db	envoyé → 
+t_12803f21	jeton incorrect — obtenez un nouveau code
+t_f2678fd3	serveur injoignable
+t_3ce656b2	Jeton du bot incorrect.
+t_d61b15f4	Ce bot est utilisé par un autre programme. Créez un bot dédié à Joy Bridge.
+t_865e2e93	Vérifiez votre connexion internet.
+t_115e2e81	Aucun message trouvé. Écrivez à votre bot dans Telegram puis réessayez.
+t_dbc13d42	Aucun enregistrement.
+t_5844fa43	Passer
+t_cdfc6e09	Retour
+t_7a671ef5	Tutoriel · 
+t_def9cb9f	Commencer
+t_a41dbf02	Suivant
+t_91edfc81	Un pont pour vos⏎notifications.
+t_f0e640f2	Il copie les notifications de votre téléphone vers Telegram ou votre propre serveur.
+t_a00e1f3c	KakaoTalk · SMS
+t_ba163d2b	Telegram · votre serveur
+t_cfa6377b	Durée
+t_fd7b41ce	Environ 5 minutes
+t_0f2b0ba6	Il vous faut
+t_eea20e7d	Telegram (pour les lire)
+t_b8143bc2	Coût
+t_3fe0eddf	Gratuit · sans pub · sans limite
+t_175f6a4f	Vos notifications ne vont que là où vous le décidez. Rien n’est envoyé au développeur.
+t_13d4cee6	Créez votre propre⏎bot Telegram.
+t_fbe75479	C’est votre boîte aux lettres pour les notifications. Une seule fois.
+t_964508ad	Ouvrez @BotFather avec le bouton ci-dessous
+t_740b6890	Envoyez /newbot
+t_4198df2c	Choisissez un nom, puis un identifiant finissant par « bot »⏎ex. maison_alerte_bot
+t_99c38573	Appuyez longuement sur le jeton 123456789:AA… et copiez-le
+t_f195aeed	Ouvrir @BotFather
+t_9705f9be	⚠ Le jeton est comme un mot de passe. Ne le partagez jamais.
+t_f376632d	Collez le jeton,⏎laissez-le vous trouver.
+t_6866c0c7	Dans l’écran des réglages, section « 01 · Destination ».
+t_68c8a80c	Collez le jeton dans « Jeton du bot »
+t_0b962d9d	Dans Telegram, ouvrez votre nouveau bot et touchez Démarrer ou envoyez un message
+t_8f412d5f	Revenez ici et touchez « Trouver le chat ID » → il se remplit tout seul
+t_ca96bc1f	S’il ne vous trouve pas, refaites ② et réessayez dans quelques secondes.
+t_7f0c314b	Choisissez les⏎applis.
+t_7c8e16b1	Section « 02 · Applis et règles ». KakaoTalk et SMS sont activés par défaut.
+t_40691858	« Choisir les applis » → cochez les populaires ★
+t_e9bb7295	Mots exclus : codes de vérification et pubs déjà filtrés
+t_b915f286	Mots inclus : transfert seulement s’ils apparaissent⏎ex. Maman,Papa,chef
+t_f4681585	Utilisez « Heures calmes » pour recevoir sans son la nuit
+t_2d943c28	Accordez deux⏎autorisations.
+t_d022f98f	Le téléphone doit autoriser Joy Bridge à lire les notifications. Faites-le ici.
+t_13ee6816	① Accès aux notifications → activez Joy Bridge
+t_f90c5a28	Bloqué comme « paramètre restreint » ?⏎Paramètres → Applis → Joy Bridge → ⋮ → « Autoriser les paramètres restreints » → refaire ①
+t_5cedf340	Réglez Joy Bridge sur « Non restreinte », sinon le téléphone peut l’endormir.
+t_68f1b5b0	Un test,⏎et c’est fini.
+t_b639983f	Touchez « Enregistrer et envoyer un test » dans la section « 04 · Vérifier ».
+t_45cb3322	Envoyer un test
+t_9481173c	quelques secondes
+t_4a3c7d5b	Arrive dans Telegram ✓
+t_8a1b40b2	S’il est arrivé, c’est réglé. Les nouveaux messages arriveront aussi dans Telegram.
+t_d9737c4e	Rien ? Voyez la raison dans « Envois récents ».
+t_4aac274c	Envie de résumés IA et de brouillons de réponse ? Installez le serveur gratuit (voir GitHub).
+t_d6f6fd5c	Guide d’installation du serveur
+t_b84d7715	Rouvrez ceci à tout moment via « Tutoriel » en haut des réglages.
+t_d6d63697	Facultatif — laissez désactivé si vous n’utilisez que Telegram. L’URL est celle que donne n8n, Make ou Home Assistant quand vous créez un déclencheur « Webhook ».
+t_e44f8339	Seulement si vous avez installé le serveur Joy Bridge (voir GitHub). Le code arrive dans Telegram à la fin de l’installation ; pour le récupérer, lancez ‘bash manage.sh code’ sur le serveur.
+t_26643376	Vérification…
+t_02e3ef8c	Bot confirmé : 
+t_063fc5e0	En attente… touchez DÉMARRER (START) dans Telegram (60 s max)
+t_da927aa4	Ouvrir mon bot
+t_d2c0aec0	Fermer
+t_0fcae5ac	Un autre programme (Hermes, OpenClaw, un serveur…) lit déjà ce bot, Joy Bridge ne voit donc pas votre message. Créez un bot dédié à Joy Bridge ou saisissez le chat ID vous-même.
+t_84be0787	Aucun DÉMARRER reçu en 60 secondes. Ouvrez votre bot, touchez DÉMARRER (ou envoyez « salut »), puis réessayez.
+t_ad509afe	Revenez ici et touchez « Coller et vérifier »
+t_53cb4327	Laissez votre bot⏎vous trouver.
+t_4ad53e39	Deux touches : ouvrez votre bot, puis laissez Joy Bridge vous trouver.
+t_9384b4a7	Coller et vérifier
+t_4b80f54c	Vérifiez d’abord le jeton du bot à la page précédente.
+t_fe5e7421	Dans Telegram, touchez DÉMARRER (ou envoyez un message), revenez et touchez ②.
+t_1cc002f1	Trouver le chat ID automatiquement
+t_f68a4602	Enregistré — chat ID 
+t_39544428	Chat ID (vous pouvez aussi le saisir)
+t_91c710ad	Sélection actuelle : 
+t_f9ea16fb	○ Pas encore autorisé
+t_54d40567	✓ Batterie : non restreinte
+t_278dc124	○ Batterie : peut être restreinte

@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- 자동 생성: i18n/build_strings.py (zh-CN) — 직접 고치지 말고 i18n/zh-CN.txt 를 고치세요 -->
 <resources>
+    <string name="t_b7959dac">要转发的应用（★ 常用）</string>
+    <string name="t_51bac044">取消</string>
     <string name="t_2a9a34ab">免费 · 开源</string>
     <string name="t_681910ba">通知，\n送到你想要的地方。</string>
     <string name="t_a23b4d20">把 KakaoTalk、短信和聊天软件的通知转发到 Telegram 或你自己的服务器。没有广告，没有期限。</string>
@@ -15,11 +17,13 @@
     <string name="t_8d612e97">点下面的按钮自动填写</string>
     <string name="t_ce747fa3">查找 chat ID</string>
     <string name="t_871def9f">Webhook（高级）</string>
+    <string name="t_d6d63697">可选 — 只用 Telegram 就保持关闭。URL 是在 n8n、Make 或 Home Assistant 创建“Webhook”触发器后得到的地址。</string>
     <string name="t_aa562900">POST 到任意网址（n8n、Make、Home Assistant、你的服务器）。占位符: {{app_name}} {{sender}} {{text}} {{time}} {{package}}</string>
     <string name="t_1025a02b">请求头（每行一个，名称: 值）</string>
     <string name="t_128198ba">正文模板</string>
     <string name="t_0dc541d5">恢复默认</string>
     <string name="t_40bc912f">Joy Bridge 服务器（AI 助理）</string>
+    <string name="t_e44f8339">仅限已安装 Joy Bridge 服务器的用户（见 GitHub）。安装完成后设置码会发到 Telegram；要重新获取，在服务器上运行“bash manage.sh code”。</string>
     <string name="t_0433f811">在自己的电脑上安装服务器后，AI 会帮你总结并起草回复。请粘贴服务器给出的设置码。</string>
     <string name="t_047b5eae">粘贴设置码</string>
     <string name="t_b02795fb">服务器地址（每行一个，从上往下尝试）</string>
@@ -72,8 +76,12 @@
     <string name="t_7e6268cd">"等待中: "</string>
     <string name="t_470d0c03">未选择应用。</string>
     <string name="t_6cdb967c">请先输入机器人令牌</string>
-    <string name="t_16a69772">查找中…</string>
+    <string name="t_26643376">确认中…</string>
     <string name="t_246063be">chat ID</string>
+    <string name="t_02e3ef8c">"已确认机器人: "</string>
+    <string name="t_063fc5e0">等待中… 请在 Telegram 点“开始”(START)（最多 60 秒）</string>
+    <string name="t_da927aa4">打开我的机器人</string>
+    <string name="t_d2c0aec0">关闭</string>
     <string name="t_914ff472">找到了</string>
     <string name="t_c59131ad">"chat ID "</string>
     <string name="t_2c2cdac0">" 已填入。发送一次测试吧。"</string>
@@ -86,8 +94,6 @@
     <string name="t_757c15a0">设置已复制到剪贴板。\n⚠ 其中包含机器人令牌等机密信息，请勿发给他人。</string>
     <string name="t_9ae2cb2b">导入</string>
     <string name="t_b7e23c43">设置已导入</string>
-    <string name="t_b7959dac">要转发的应用（★ 常用）</string>
-    <string name="t_51bac044">取消</string>
     <string name="t_b8315d6c">剪贴板是空的。</string>
     <string name="t_73b387e1">这不是设置码。请复制以 \'JOYBRIDGE1:\' 开头的代码。</string>
     <string name="t_d37c72f7">无法读取设置码。</string>
@@ -106,9 +112,9 @@
     <string name="t_12803f21">令牌错误 — 请重新获取设置码</string>
     <string name="t_f2678fd3">无法连接服务器</string>
     <string name="t_3ce656b2">机器人令牌错误。</string>
-    <string name="t_d61b15f4">这个机器人正被其他程序使用。请专门为 Joy Bridge 新建一个机器人。</string>
     <string name="t_865e2e93">请检查网络连接。</string>
-    <string name="t_115e2e81">没有找到消息。请在 Telegram 给你的机器人发任意消息后再试。</string>
+    <string name="t_0fcae5ac">其他程序（Hermes、OpenClaw 或服务器等）正在读取这个机器人的消息，所以找不到。请专门为 Joy Bridge 新建一个机器人，或直接输入 chat ID。</string>
+    <string name="t_84be0787">60 秒内没有收到“开始”。请打开机器人，点“开始”（或发送“你好”）后再试。</string>
     <string name="t_dbc13d42">暂无记录。</string>
     <string name="t_5844fa43">跳过</string>
     <string name="t_cdfc6e09">上一步</string>
@@ -132,13 +138,11 @@
     <string name="t_740b6890">发送 /newbot</string>
     <string name="t_4198df2c">起个名字，再设置以“bot”结尾的用户名\n例: myhome_alert_bot</string>
     <string name="t_99c38573">长按收到的令牌 123456789:AA… 并复制</string>
+    <string name="t_ad509afe">回到这个页面，点“粘贴 · 确认”</string>
     <string name="t_f195aeed">打开 @BotFather</string>
     <string name="t_9705f9be">⚠ 令牌相当于密码，绝不要发给别人。</string>
-    <string name="t_f376632d">粘贴令牌，\n让它找到你。</string>
-    <string name="t_6866c0c7">在设置页面的“01 · 目的地”中操作。</string>
-    <string name="t_68c8a80c">把复制的令牌粘贴到“机器人令牌”</string>
-    <string name="t_0b962d9d">在 Telegram 打开刚建的机器人，点“开始”或发任意消息</string>
-    <string name="t_8f412d5f">回到 Joy Bridge 点“查找 chat ID”→ 数字会自动填好</string>
+    <string name="t_53cb4327">让机器人\n找到你。</string>
+    <string name="t_4ad53e39">点两下就好: 打开机器人，再让 Joy Bridge 找到你。</string>
     <string name="t_ca96bc1f">如果找不到，请重做 ② 并在几秒后再试。</string>
     <string name="t_7f0c314b">选择要发送的\n应用。</string>
     <string name="t_7c8e16b1">在“02 · 应用与规则”中。默认已开启 KakaoTalk 和短信。</string>
@@ -153,12 +157,20 @@
     <string name="t_5cedf340">把 Joy Bridge 设为“不受限制”，否则手机可能让它休眠。</string>
     <string name="t_68f1b5b0">测试一次，\n就完成了。</string>
     <string name="t_b639983f">在“04 · 检查”中点“保存并发送测试”。</string>
-    <string name="t_45cb3322">发送测试</string>
-    <string name="t_9481173c">几秒钟</string>
-    <string name="t_4a3c7d5b">到达 Telegram ✓</string>
     <string name="t_8a1b40b2">收到了就设置完成。以后新消息也会出现在 Telegram。</string>
     <string name="t_d9737c4e">没收到？在“最近发送记录”里查看原因。</string>
     <string name="t_4aac274c">想要 AI 总结和回复草稿？安装免费服务器（见 GitHub）。</string>
     <string name="t_d6f6fd5c">服务器安装指南</string>
     <string name="t_b84d7715">随时可以在设置页面顶部的“教程”中再次查看。</string>
+    <string name="t_9384b4a7">粘贴 · 确认</string>
+    <string name="t_4b80f54c">请先在上一页确认机器人令牌。</string>
+    <string name="t_fe5e7421">在 Telegram 点“开始”（或发任意消息），然后回来点 ②。</string>
+    <string name="t_1cc002f1">自动查找 chat ID</string>
+    <string name="t_f68a4602">"已保存 — chat ID "</string>
+    <string name="t_39544428">chat ID（也可手动输入）</string>
+    <string name="t_91c710ad">"当前已选: "</string>
+    <string name="t_f9ea16fb">○ 尚未允许</string>
+    <string name="t_54d40567">✓ 电池: 不受限制</string>
+    <string name="t_278dc124">○ 电池: 可能受限</string>
+    <string name="t_45cb3322">发送测试</string>
 </resources>

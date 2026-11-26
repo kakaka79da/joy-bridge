@@ -2,7 +2,9 @@
 """i18n/*.txt 번역 → app/src/main/res/values-*/i18n_strings.xml
 
 - 원문은 자바 코드의 L.t("한국어", "English") 호출. 키 = "t_" + CRC32(영어 문장).
-- 언어 파일은 영어 순서(source.json)와 같은 줄 순서. ⏎ = 줄바꿈, ∅ = 빈 문자열.
+- 언어 파일 <lang>.tsv : 한 줄에 "키<TAB>번역". ⏎ = 줄바꿈, ∅ = 빈 문자열.
+- 번역이 없는 키는 영어로 표시되고 목록을 경고로 보여 준다. 코드에서 사라진 키는 무시.
+- en.tsv 는 번역가용 참고 파일로 자동 생성된다.
 - 원문과 번역의 ①②③·@BotFather·{{변수}}·줄바꿈 수가 다르면 실패한다.
 사용:  python3 i18n/build_strings.py      (android/ 에서)
 """
@@ -21,6 +23,8 @@ CHECK = ["①", "②", "③", "@BotFather", "{{app_name}}", "{{package}}", "JOYB
 pat = re.compile(r'L\.t\(\s*("(?:[^"\\]|\\.)*")\s*,\s*("(?:[^"\\]|\\.)*")\s*\)', re.S)
 src = {}
 for f in sorted(SRC.glob("*.java")):
+    if f.name == "L.java":
+        continue
     for m in pat.finditer(f.read_text()):
         ko, en = json.loads(m.group(1)), json.loads(m.group(2))
         if not en:
@@ -58,23 +62,34 @@ def write(lang: str, table: dict):
 errors = []
 write("en", {k: v["en"] for k, v in src.items()})
 write("ko", {k: v["ko"] for k, v in src.items()})
-for path in sorted((ROOT / "i18n").glob("*.txt")):
+(ROOT / "i18n" / "en.tsv").write_text("".join(f"{k}\t{src[k]['en'].replace(chr(10), '⏎')}\n" for k in keys), encoding="utf-8")
+missing_all = {}
+for path in sorted((ROOT / "i18n").glob("*.tsv")):
     lang = path.stem
-    lines = path.read_text(encoding="utf-8").rstrip("\n").split("\n")
-    if len(lines) != len(keys):
-        errors.append(f"{lang}: 줄 수 {len(lines)} ≠ {len(keys)}"); continue
-    table = {}
-    for i, (k, line) in enumerate(zip(keys, lines), 1):
+    if lang == "en":
+        continue
+    rows = {}
+    for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        if not line.strip():
+            continue
+        k, _, v = line.partition("\t")
+        rows[k] = v
+    table, missing = {}, []
+    for k in keys:
         en = src[k]["en"]
-        tr = "" if line.strip() == "∅" else line.replace("⏎", "\n")
+        if k not in rows:
+            missing.append(k); table[k] = en; continue
+        tr = "" if rows[k].strip() == "∅" else rows[k].replace("⏎", "\n")
         if en.count("\n") != tr.count("\n"):
-            errors.append(f"{lang}:{i} 줄바꿈 수 다름 — {en[:30]!r}")
+            errors.append(f"{lang}:{k} 줄바꿈 수 다름 — {en[:30]!r}")
         for tok in CHECK:
             if (tok in en) != (tok in tr):
-                errors.append(f"{lang}:{i} '{tok}' 불일치 — {en[:30]!r}")
+                errors.append(f"{lang}:{k} '{tok}' 불일치 — {en[:30]!r}")
         table[k] = keep_space(en, tr)
     write(lang, table)
-    print(f"  ✔ {lang:6} {DIRS[lang]}")
+    if missing:
+        missing_all[lang] = missing
+    print(f"  ✔ {lang:6} {DIRS[lang]}" + (f"  (번역 없음 {len(missing)}개 → 영어)" if missing else ""))
 
 if errors:
     print("\n".join(errors)); sys.exit(1)

@@ -1,0 +1,182 @@
+t_2a9a34ab	Gratis · Sumber terbuka
+t_681910ba	Notifikasi Anda,⏎ke mana pun Anda mau.
+t_a23b4d20	Meneruskan notifikasi KakaoTalk, SMS, dan aplikasi pesan ke Telegram atau server Anda sendiri. Tanpa iklan, tanpa batas waktu.
+t_1d7e820b	Baru di sini? Tutorial (5 menit)
+t_ffbfc071	Penerusan aktif
+t_b85ab17d	Tujuan
+t_cf1d275d	Kirim ke mana
+t_5e34e14a	Satu saja cukup. Baru pertama kali? Mulai dengan Telegram — tidak perlu server.
+t_4867e6b9	Langsung ke Telegram
+t_2fb083a9	① Di Telegram buka @BotFather → /newbot⏎② Tempel token bot di bawah⏎③ Kirim pesan apa saja ke bot Anda, lalu ketuk ‘Cari chat ID’
+t_99382a10	Token bot
+t_8d612e97	Ketuk cari di bawah
+t_ce747fa3	Cari chat ID
+t_871def9f	Webhook (lanjutan)
+t_aa562900	Mengirim POST ke URL mana pun (n8n, Make, Home Assistant, server Anda). Placeholder: {{app_name}} {{sender}} {{text}} {{time}} {{package}}
+t_1025a02b	Header (satu per baris, Nama: nilai)
+t_128198ba	Template isi
+t_0dc541d5	Kembalikan ke bawaan
+t_40bc912f	Server Joy Bridge (asisten AI)
+t_0433f811	Pasang server di komputer Anda sendiri, lalu AI akan meringkas dan membuat draf balasan. Tempel kode pengaturan dari server.
+t_047b5eae	Tempel kode pengaturan
+t_b02795fb	URL server (satu per baris, dicoba berurutan)
+t_9ef68e3f	Token
+t_154e1e32	Apa yang dikirim
+t_0c59106c	Aplikasi & aturan
+t_192cacf9	Pilih aplikasi
+t_47501836	Kata dikecualikan — jangan kirim jika ada (pisahkan dengan koma)
+t_93a3b481	kode verifikasi
+t_cb29c0de	Kata wajib — kosong = semua, selain itu hanya yang memuatnya
+t_e63355bd	mis. rapat,tenggat
+t_a6bd9e1e	Jam tenang (kirim tanpa suara)
+t_71c5862b	jam sampai
+t_916b06e7	jam
+t_b6eb55c8	Pengaturan sekali saja
+t_ab7143b8	Izin
+t_5060dfd3	① Izinkan akses notifikasi
+t_6f65d1ca	Jika diblokir sebagai ‘setelan terbatas’: Setelan → Aplikasi → Joy Bridge → ⋮ (kanan atas) → Izinkan setelan terbatas → coba ① lagi
+t_6632933b	② Kecualikan dari pengoptimalan baterai
+t_370fd275	Setel Joy Bridge ke ‘Tidak dibatasi’. Jika tidak, ponsel bisa menidurkan aplikasi dan notifikasi terlewat.
+t_fd4f8317	Periksa
+t_1cf913e3	Uji & riwayat
+t_7291d041	Simpan & kirim uji
+t_86a89067	50 pengiriman terakhir
+t_ab10df8b	Ekspor pengaturan (papan klip)
+t_6f080975	Impor pengaturan (papan klip)
+t_82a6cf13	Contoh
+t_75d5db7a	Cara orang memakainya
+t_4302ea6b	Jangan lewatkan pesan keluarga
+t_55172676	Telegram aktif → aplikasi: KakaoTalk → kata wajib: Ibu,Ayah. Baca di laptop saat rapat.
+t_6729f78c	SMS ponsel kantor ke ponsel pribadi
+t_63ac8e42	Pasang di ponsel kantor → Telegram aktif → aplikasi: Pesan. Tetap terima SMS walau ponsel ditinggal di rumah.
+t_23e55a96	Hubungkan asisten AI
+t_705bd2ac	Pasang server → tempel kode pengaturan. AI meringkas email dan obrolan serta membuat draf balasan di Telegram.
+t_a1efe945	Pembuat · Dukungan
+t_da772391	Oleh mkang · Lisensi MIT · versi 
+t_645c49ef	Jika ini membantu, traktir saya kopi. Dukungan dipakai untuk pemeliharaan aplikasi dan server, perangkat keras, panduan, dan proyek.
+t_f9a12753	KakaoPay (Korea)
+t_83dfdfa4	Kontak
+t_558f85a1	Kode sumber · Kebijakan privasi
+t_fcbdeb27	Dukungan bersifat sukarela, bukan pembelian atau langganan. Aplikasi ini tidak pernah mengirim notifikasi Anda ke pengembang.
+t_5a17fb51	Akses notifikasi diizinkan
+t_6e9bff9f	Perlu akses notifikasi → langkah 03
+t_34d8cb6d	Belum ada tujuan → langkah 01
+t_a61e492b	Mengirim ke: 
+t_022a5f43	Belum ada aplikasi → langkah 02
+t_af5b1081	Aplikasi: 
+t_59bf0406	Terakhir: 
+t_0a6111dd	belum ada
+t_7e6268cd	Menunggu: 
+t_470d0c03	Belum ada aplikasi yang dipilih.
+t_6cdb967c	Masukkan token bot terlebih dahulu
+t_16a69772	Mencari…
+t_246063be	Chat ID
+t_914ff472	Ditemukan
+t_c59131ad	Chat ID 
+t_2c2cdac0	 sudah diisi. Kirim uji coba.
+t_ada53c71	Kode pengaturan
+t_386534ec	Pengaturan server diterapkan
+t_1c9d89f5	Mengirim…
+t_180fe928	Hasil uji
+t_96a90d10	Pengiriman terbaru
+t_0b03f2c9	Diekspor
+t_757c15a0	Pengaturan disalin ke papan klip.⏎⚠ Berisi rahasia seperti token bot. Jangan bagikan.
+t_9ae2cb2b	Impor
+t_b7e23c43	Pengaturan diimpor
+t_b7959dac	Aplikasi yang diteruskan  (★ populer)
+t_51bac044	Batal
+t_b8315d6c	Papan klip kosong.
+t_73b387e1	Bukan kode pengaturan. Salin kode yang diawali 'JOYBRIDGE1:'.
+t_d37c72f7	Kode pengaturan tidak terbaca.
+t_86e9f940	Bukan file pengaturan Joy Bridge.
+t_d0937175	Pengaturan tidak terbaca.
+t_fd3109b1	Uji koneksi. Kalau Anda melihat ini, berarti berhasil!
+t_03ea311d	Tidak ada tujuan aktif. Aktifkan satu di langkah 01.
+t_fd45428c	Telegram
+t_45c92eca	Webhook
+t_5dc1d0c0	Server
+t_bac42aa9	terkirim
+t_621d2db2	token bot salah
+t_0b589101	chat ID salah, atau Anda belum mengirim pesan ke bot
+t_ed46f7d2	tidak ada koneksi
+t_dc0034db	terkirim → 
+t_12803f21	token salah — ambil kode pengaturan baru
+t_f2678fd3	server tidak terjangkau
+t_3ce656b2	Token bot salah.
+t_d61b15f4	Bot ini dipakai program lain. Buat bot baru khusus untuk Joy Bridge.
+t_865e2e93	Periksa koneksi internet Anda.
+t_115e2e81	Pesan tidak ditemukan. Kirim apa saja ke bot Anda di Telegram, lalu coba lagi.
+t_dbc13d42	Belum ada catatan.
+t_5844fa43	Lewati
+t_cdfc6e09	Kembali
+t_7a671ef5	Tutorial · 
+t_def9cb9f	Mulai
+t_a41dbf02	Berikutnya
+t_91edfc81	Jembatan untuk⏎notifikasi Anda.
+t_f0e640f2	Menyalin notifikasi di ponsel Anda ke Telegram atau server Anda sendiri.
+t_a00e1f3c	KakaoTalk · SMS
+t_ba163d2b	Telegram · server Anda
+t_cfa6377b	Waktu
+t_fd7b41ce	Sekitar 5 menit
+t_0f2b0ba6	Yang dibutuhkan
+t_eea20e7d	Telegram (tempat Anda membacanya)
+t_b8143bc2	Biaya
+t_3fe0eddf	Gratis · tanpa iklan · tanpa batas
+t_175f6a4f	Notifikasi hanya dikirim ke tempat yang Anda pilih. Tidak ada yang dikirim ke pengembang.
+t_13d4cee6	Buat bot Telegram⏎milik Anda.
+t_fbe75479	Ini kotak surat untuk notifikasi Anda. Cukup sekali.
+t_964508ad	Buka @BotFather dengan tombol di bawah
+t_740b6890	Kirim /newbot
+t_4198df2c	Pilih nama, lalu username yang diakhiri ‘bot’⏎mis. rumahku_info_bot
+t_99c38573	Tekan lama token 123456789:AA… lalu salin
+t_f195aeed	Buka @BotFather
+t_9705f9be	⚠ Token itu seperti kata sandi. Jangan pernah dibagikan.
+t_f376632d	Tempel token,⏎biarkan ia menemukan Anda.
+t_6866c0c7	Di layar pengaturan, bagian ‘01 · Tujuan’.
+t_68c8a80c	Tempel token ke ‘Token bot’
+t_0b962d9d	Di Telegram buka bot baru Anda lalu ketuk Mulai atau kirim apa saja
+t_8f412d5f	Kembali ke sini, ketuk ‘Cari chat ID’ → terisi otomatis
+t_ca96bc1f	Jika tidak ketemu, ulangi ② dan coba lagi beberapa detik kemudian.
+t_7f0c314b	Pilih⏎aplikasinya.
+t_7c8e16b1	Bagian ‘02 · Aplikasi & aturan’. KakaoTalk dan SMS aktif secara bawaan.
+t_40691858	‘Pilih aplikasi’ → centang yang populer ★
+t_e9bb7295	Kata dikecualikan: kode verifikasi dan iklan sudah tersaring
+t_b915f286	Kata wajib: hanya teruskan jika memuatnya⏎mis. Ibu,Ayah,bos
+t_f4681585	Pakai ‘Jam tenang’ untuk menerima tanpa suara di malam hari
+t_2d943c28	Izinkan dua⏎izin.
+t_d022f98f	Ponsel harus mengizinkan Joy Bridge membaca notifikasi. Lakukan di sini.
+t_13ee6816	① Akses notifikasi → aktifkan Joy Bridge
+t_f90c5a28	Diblokir sebagai ‘setelan terbatas’?⏎Setelan → Aplikasi → Joy Bridge → ⋮ → ‘Izinkan setelan terbatas’ → coba ① lagi
+t_5cedf340	Setel Joy Bridge ke ‘Tidak dibatasi’, atau ponsel bisa menidurkannya.
+t_68f1b5b0	Satu uji coba,⏎selesai.
+t_b639983f	Ketuk ‘Simpan & kirim uji’ di bagian ‘04 · Periksa’.
+t_45cb3322	Kirim uji
+t_9481173c	beberapa detik
+t_4a3c7d5b	Sampai di Telegram ✓
+t_8a1b40b2	Kalau sudah sampai, selesai. Obrolan baru akan muncul juga di Telegram.
+t_d9737c4e	Tidak ada? Lihat alasannya di ‘Pengiriman terbaru’.
+t_4aac274c	Mau ringkasan AI dan draf balasan? Pasang server gratis (lihat GitHub).
+t_d6f6fd5c	Panduan instalasi server
+t_b84d7715	Buka lagi kapan saja dari ‘Tutorial’ di bagian atas pengaturan.
+t_d6d63697	Opsional — biarkan mati jika hanya memakai Telegram. URL-nya adalah alamat yang diberikan n8n, Make, atau Home Assistant saat Anda membuat pemicu “Webhook”.
+t_e44f8339	Hanya jika Anda memasang server Joy Bridge (lihat GitHub). Kode pengaturan dikirim ke Telegram setelah instalasi; untuk memintanya lagi, jalankan ‘bash manage.sh code’ di server.
+t_26643376	Memeriksa…
+t_02e3ef8c	Bot terkonfirmasi: 
+t_063fc5e0	Menunggu… ketuk MULAI (START) di Telegram (maks. 60 detik)
+t_da927aa4	Buka bot saya
+t_d2c0aec0	Tutup
+t_0fcae5ac	Program lain (mis. Hermes, OpenClaw, atau server) sedang membaca bot ini, jadi Joy Bridge tidak bisa melihat pesan Anda. Buat bot baru khusus Joy Bridge, atau ketik chat ID sendiri.
+t_84be0787	Tidak ada MULAI dalam 60 detik. Buka bot Anda, ketuk MULAI (atau kirim ‘halo’), lalu coba lagi.
+t_ad509afe	Kembali ke sini dan ketuk ‘Tempel & periksa’
+t_53cb4327	Biarkan bot⏎menemukan Anda.
+t_4ad53e39	Dua ketukan: buka bot Anda, lalu biarkan Joy Bridge menemukan Anda.
+t_9384b4a7	Tempel & periksa
+t_4b80f54c	Periksa dulu token bot di halaman sebelumnya.
+t_fe5e7421	Di Telegram ketuk MULAI (atau kirim apa saja), lalu kembali dan ketuk ②.
+t_1cc002f1	Cari chat ID otomatis
+t_f68a4602	Tersimpan — chat ID 
+t_39544428	Chat ID (bisa juga diketik)
+t_91c710ad	Dipilih saat ini: 
+t_f9ea16fb	○ Belum diizinkan
+t_54d40567	✓ Baterai: tidak dibatasi
+t_278dc124	○ Baterai: mungkin dibatasi

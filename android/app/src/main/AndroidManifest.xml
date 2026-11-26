@@ -29,7 +29,8 @@
             </intent-filter>
         </activity>
 
-        <activity android:name=".Tutorial" android:exported="false" />
+        <activity android:name=".Tutorial" android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
 
         <service
             android:name=".ForwarderService"

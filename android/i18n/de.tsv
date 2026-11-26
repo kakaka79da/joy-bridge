@@ -1,0 +1,182 @@
+t_2a9a34ab	Kostenlos · Open Source
+t_681910ba	Deine Benachrichtigungen,⏎wohin du willst.
+t_a23b4d20	Leitet Benachrichtigungen von KakaoTalk, SMS und Messengern an Telegram oder deinen eigenen Server weiter. Ohne Werbung, ohne Zeitlimit.
+t_1d7e820b	Neu hier? Anleitung (5 Min.)
+t_ffbfc071	Weiterleitung an
+t_b85ab17d	Ziel
+t_cf1d275d	Wohin senden
+t_5e34e14a	Eins reicht. Neu hier? Starte mit Telegram — kein Server nötig.
+t_4867e6b9	Direkt an Telegram
+t_2fb083a9	① In Telegram @BotFather öffnen → /newbot⏎② Bot-Token unten einfügen⏎③ Dem Bot eine Nachricht schicken, dann „Chat-ID finden“ tippen
+t_99382a10	Bot-Token
+t_8d612e97	Unten auf Finden tippen
+t_ce747fa3	Chat-ID finden
+t_871def9f	Webhook (erweitert)
+t_aa562900	Sendet POST an jede URL (n8n, Make, Home Assistant, eigener Server). Platzhalter: {{app_name}} {{sender}} {{text}} {{time}} {{package}}
+t_1025a02b	Header (einer pro Zeile, Name: Wert)
+t_128198ba	Body-Vorlage
+t_0dc541d5	Auf Standard zurücksetzen
+t_40bc912f	Joy-Bridge-Server (KI-Assistent)
+t_0433f811	Installiere den Server auf deinem eigenen Rechner – die KI fasst zusammen und entwirft Antworten. Füge den Setup-Code des Servers ein.
+t_047b5eae	Setup-Code einfügen
+t_b02795fb	Server-URLs (eine pro Zeile, der Reihe nach)
+t_9ef68e3f	Token
+t_154e1e32	Was senden
+t_0c59106c	Apps & Regeln
+t_192cacf9	Apps auswählen
+t_47501836	Ausschlusswörter — nicht senden, wenn enthalten (kommagetrennt)
+t_93a3b481	Bestätigungscode
+t_cb29c0de	Pflichtwörter — leer = alles, sonst nur mit diesen
+t_e63355bd	z. B. Meeting,Frist
+t_a6bd9e1e	Ruhezeiten (lautlos senden)
+t_71c5862b	Uhr bis
+t_916b06e7	Uhr
+t_b6eb55c8	Einmalige Einrichtung
+t_ab7143b8	Berechtigungen
+t_5060dfd3	① Benachrichtigungszugriff erlauben
+t_6f65d1ca	Bei „eingeschränkter Einstellung“: Einstellungen → Apps → Joy Bridge → ⋮ (oben rechts) → Eingeschränkte Einstellungen zulassen → ① erneut
+t_6632933b	② Von der Akku-Optimierung ausnehmen
+t_370fd275	Joy Bridge auf „Nicht eingeschränkt“ stellen. Sonst legt das Handy die App schlafen und verpasst Benachrichtigungen.
+t_fd4f8317	Prüfen
+t_1cf913e3	Test & Verlauf
+t_7291d041	Speichern & Test senden
+t_86a89067	Letzte 50 Zustellungen
+t_ab10df8b	Einstellungen exportieren (Zwischenablage)
+t_6f080975	Einstellungen importieren (Zwischenablage)
+t_82a6cf13	Beispiele
+t_75d5db7a	So wird es genutzt
+t_4302ea6b	Keine Familiennachricht verpassen
+t_55172676	Telegram an → App: KakaoTalk → Pflichtwörter: Mama,Papa. Im Meeting auf dem Laptop lesen.
+t_6729f78c	SMS vom Diensthandy aufs eigene Handy
+t_63ac8e42	Aufs Diensthandy installieren → Telegram an → App: Nachrichten. SMS kommen an, auch wenn es zu Hause bleibt.
+t_23e55a96	KI-Assistent verbinden
+t_705bd2ac	Server installieren → Setup-Code einfügen. Die KI fasst Mails und Chats zusammen und entwirft Antworten in Telegram.
+t_a1efe945	Von · Unterstützen
+t_da772391	Von mkang · MIT-Lizenz · Version 
+t_645c49ef	Wenn es dir geholfen hat, spendier mir einen Kaffee. Die Unterstützung fließt in App- und Serverbetrieb, Hardware, Anleitungen und Wartung.
+t_f9a12753	KakaoPay (Korea)
+t_83dfdfa4	Kontakt
+t_558f85a1	Quellcode · Datenschutz
+t_fcbdeb27	Unterstützung ist freiwillig und kein Kauf oder Abo. Diese App sendet deine Benachrichtigungen niemals an den Entwickler.
+t_5a17fb51	Benachrichtigungszugriff erlaubt
+t_6e9bff9f	Benachrichtigungszugriff nötig → Schritt 03
+t_34d8cb6d	Kein Ziel → Schritt 01
+t_a61e492b	Senden an: 
+t_022a5f43	Keine Apps gewählt → Schritt 02
+t_af5b1081	Apps: 
+t_59bf0406	Zuletzt: 
+t_0a6111dd	noch nichts
+t_7e6268cd	Wartend: 
+t_470d0c03	Keine Apps gewählt.
+t_6cdb967c	Zuerst den Bot-Token eingeben
+t_16a69772	Suche…
+t_246063be	Chat-ID
+t_914ff472	Gefunden
+t_c59131ad	Chat-ID 
+t_2c2cdac0	 eingetragen. Sende einen Test.
+t_ada53c71	Setup-Code
+t_386534ec	Servereinstellungen übernommen
+t_1c9d89f5	Sende…
+t_180fe928	Testergebnis
+t_96a90d10	Letzte Zustellungen
+t_0b03f2c9	Exportiert
+t_757c15a0	Einstellungen in die Zwischenablage kopiert.⏎⚠ Enthält Geheimnisse wie den Bot-Token. Nicht teilen.
+t_9ae2cb2b	Importieren
+t_b7e23c43	Einstellungen importiert
+t_b7959dac	Weiterzuleitende Apps  (★ beliebt)
+t_51bac044	Abbrechen
+t_b8315d6c	Die Zwischenablage ist leer.
+t_73b387e1	Kein Setup-Code. Kopiere den Code, der mit 'JOYBRIDGE1:' beginnt.
+t_d37c72f7	Setup-Code konnte nicht gelesen werden.
+t_86e9f940	Keine Joy-Bridge-Einstellungsdatei.
+t_d0937175	Einstellungen konnten nicht gelesen werden.
+t_fd3109b1	Verbindungstest. Wenn du das siehst, klappt es!
+t_03ea311d	Kein Ziel aktiv. Schalte in Schritt 01 eines ein.
+t_fd45428c	Telegram
+t_45c92eca	Webhook
+t_5dc1d0c0	Server
+t_bac42aa9	gesendet
+t_621d2db2	falscher Bot-Token
+t_0b589101	falsche Chat-ID, oder du hast dem Bot noch nicht geschrieben
+t_ed46f7d2	keine Verbindung
+t_dc0034db	gesendet → 
+t_12803f21	falscher Token — neuen Setup-Code holen
+t_f2678fd3	Server nicht erreichbar
+t_3ce656b2	Falscher Bot-Token.
+t_d61b15f4	Dieser Bot wird von einem anderen Programm benutzt. Erstelle einen eigenen Bot nur für Joy Bridge.
+t_865e2e93	Prüfe deine Internetverbindung.
+t_115e2e81	Keine Nachricht gefunden. Schreib deinem Bot in Telegram etwas und versuche es erneut.
+t_dbc13d42	Noch keine Einträge.
+t_5844fa43	Überspringen
+t_cdfc6e09	Zurück
+t_7a671ef5	Anleitung · 
+t_def9cb9f	Los geht’s
+t_a41dbf02	Weiter
+t_91edfc81	Eine Brücke für deine⏎Benachrichtigungen.
+t_f0e640f2	Sie kopiert die Benachrichtigungen deines Handys zu Telegram oder auf deinen eigenen Server.
+t_a00e1f3c	KakaoTalk · SMS
+t_ba163d2b	Telegram · dein Server
+t_cfa6377b	Dauer
+t_fd7b41ce	Etwa 5 Minuten
+t_0f2b0ba6	Du brauchst
+t_eea20e7d	Telegram (zum Lesen)
+t_b8143bc2	Kosten
+t_3fe0eddf	Kostenlos · ohne Werbung · ohne Zeitlimit
+t_175f6a4f	Deine Benachrichtigungen gehen nur dorthin, wo du willst. An den Entwickler wird nichts gesendet.
+t_13d4cee6	Erstelle deinen eigenen⏎Telegram-Bot.
+t_fbe75479	Das ist dein Briefkasten für Benachrichtigungen. Nur einmal nötig.
+t_964508ad	@BotFather mit dem Button unten öffnen
+t_740b6890	/newbot senden
+t_4198df2c	Namen wählen, dann einen Benutzernamen, der auf „bot“ endet⏎z. B. meinzuhause_alarm_bot
+t_99c38573	Token 123456789:AA… lange drücken und kopieren
+t_f195aeed	@BotFather öffnen
+t_9705f9be	⚠ Der Token ist wie ein Passwort. Niemals weitergeben.
+t_f376632d	Token einfügen,⏎finden lassen.
+t_6866c0c7	Im Einstellungsbildschirm, Abschnitt „01 · Ziel“.
+t_68c8a80c	Token in „Bot-Token“ einfügen
+t_0b962d9d	In Telegram den neuen Bot öffnen und Starten tippen oder etwas senden
+t_8f412d5f	Hierher zurück, „Chat-ID finden“ tippen → wird automatisch eingetragen
+t_ca96bc1f	Falls nichts gefunden wird, ② wiederholen und in ein paar Sekunden erneut versuchen.
+t_7f0c314b	Apps⏎auswählen.
+t_7c8e16b1	Abschnitt „02 · Apps & Regeln“. KakaoTalk und SMS sind standardmäßig an.
+t_40691858	„Apps auswählen“ → beliebte mit ★ ankreuzen
+t_e9bb7295	Ausschlusswörter: Bestätigungscodes und Werbung sind schon gefiltert
+t_b915f286	Pflichtwörter: nur weiterleiten, wenn enthalten⏎z. B. Mama,Papa,Chef
+t_f4681585	Nachts mit „Ruhezeiten“ lautlos empfangen
+t_2d943c28	Zwei Berechtigungen⏎erlauben.
+t_d022f98f	Das Handy muss Joy Bridge das Lesen von Benachrichtigungen erlauben. Gleich hier.
+t_13ee6816	① Benachrichtigungszugriff → Joy Bridge einschalten
+t_f90c5a28	Als „eingeschränkte Einstellung“ blockiert?⏎Einstellungen → Apps → Joy Bridge → ⋮ → „Eingeschränkte Einstellungen zulassen“ → ① erneut
+t_5cedf340	Joy Bridge auf „Nicht eingeschränkt“ stellen, sonst legt das Handy sie schlafen.
+t_68f1b5b0	Ein Test,⏎fertig.
+t_b639983f	Tippe in Abschnitt „04 · Prüfen“ auf „Speichern & Test senden“.
+t_45cb3322	Test senden
+t_9481173c	ein paar Sekunden
+t_4a3c7d5b	Kommt in Telegram an ✓
+t_8a1b40b2	Angekommen? Dann bist du fertig. Neue Chats erscheinen jetzt auch in Telegram.
+t_d9737c4e	Nichts? Den Grund unter „Letzte Zustellungen“ prüfen.
+t_4aac274c	KI-Zusammenfassungen und Antwortentwürfe? Installiere den kostenlosen Server (siehe GitHub).
+t_d6f6fd5c	Server-Anleitung
+t_b84d7715	Jederzeit wieder über „Anleitung“ oben in den Einstellungen öffnen.
+t_d6d63697	Optional — aus lassen, wenn du nur Telegram nutzt. Die URL bekommst du von n8n, Make oder Home Assistant, wenn du einen „Webhook“-Trigger anlegst.
+t_e44f8339	Nur wenn du den Joy-Bridge-Server installiert hast (siehe GitHub). Der Setup-Code kommt nach der Installation per Telegram; erneut holen mit ‘bash manage.sh code’ auf dem Server.
+t_26643376	Prüfe…
+t_02e3ef8c	Bot bestätigt: 
+t_063fc5e0	Warte… tippe in Telegram auf STARTEN (START) (max. 60 s)
+t_da927aa4	Meinen Bot öffnen
+t_d2c0aec0	Schließen
+t_0fcae5ac	Ein anderes Programm (z. B. Hermes, OpenClaw oder ein Server) liest diesen Bot, daher sieht Joy Bridge deine Nachricht nicht. Erstelle einen eigenen Bot nur für Joy Bridge oder gib die Chat-ID selbst ein.
+t_84be0787	Innerhalb von 60 Sekunden kam kein STARTEN. Öffne deinen Bot, tippe STARTEN (oder schreib ‚hallo‘) und versuche es erneut.
+t_ad509afe	Hierher zurück und „Einfügen & prüfen“ tippen
+t_53cb4327	Lass deinen Bot⏎dich finden.
+t_4ad53e39	Zwei Tipps: Bot öffnen, dann findet Joy Bridge dich.
+t_9384b4a7	Einfügen & prüfen
+t_4b80f54c	Prüfe zuerst den Bot-Token auf der vorigen Seite.
+t_fe5e7421	Tippe in Telegram auf STARTEN (oder schreib etwas), komm zurück und tippe ②.
+t_1cc002f1	Chat-ID automatisch finden
+t_f68a4602	Gespeichert — Chat-ID 
+t_39544428	Chat-ID (auch manuell eingebbar)
+t_91c710ad	Aktuell gewählt: 
+t_f9ea16fb	○ Noch nicht erlaubt
+t_54d40567	✓ Akku: nicht eingeschränkt
+t_278dc124	○ Akku: evtl. eingeschränkt

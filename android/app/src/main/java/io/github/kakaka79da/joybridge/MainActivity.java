@@ -36,6 +36,8 @@ public class MainActivity extends Activity {
     private Ui ui;
     private TextView status, appsLine;
     private Switch master, tgOn, whOn, srvOn, quietOn;
+    private LinearLayout whFields, svFields;
+    private boolean loading;
     private EditText tgToken, tgChat, whUrl, whHeaders, whBody, srvUrls, srvToken, exclude, include, qStart, qEnd;
 
     @Override
@@ -61,7 +63,7 @@ public class MainActivity extends Activity {
         status = ui.body("");
         LinearLayout stCard = ui.card();
         master = ui.toggle(L.t("전달 켜기", "Forwarding on"));
-        master.setOnCheckedChangeListener((v, on) -> { Prefs.put(this, "enabled_master", on); refresh(); });
+        master.setOnCheckedChangeListener((v, on) -> { if (loading) return; Prefs.put(this, "enabled_master", on); refresh(); });
         stCard.addView(master);
         stCard.addView(status);
         page.addView(stCard);
@@ -89,33 +91,41 @@ public class MainActivity extends Activity {
         LinearLayout wh = ui.card();
         whOn = ui.toggle(L.t("웹훅 (고급)", "Webhook (advanced)"));
         wh.addView(whOn);
-        wh.addView(ui.small(L.t("n8n · Make · Home Assistant · 내 서버 등 아무 주소로 POST 합니다. {{app_name}} {{sender}} {{text}} {{time}} {{package}} 를 바꿔 넣습니다.",
+        wh.addView(ui.small(L.t("선택 사항 — 텔레그램만 쓰면 꺼 두세요. URL은 n8n·Make·Home Assistant에서 ‘웹훅’ 트리거를 만들면 나오는 주소입니다.",
+                "Optional — leave it off if you only use Telegram. The URL is what n8n, Make or Home Assistant gives you when you create a ‘Webhook’ trigger.")));
+        whFields = ui.column(0, 0);
+        wh.addView(whFields);
+        whFields.addView(ui.small(L.t("n8n · Make · Home Assistant · 내 서버 등 아무 주소로 POST 합니다. {{app_name}} {{sender}} {{text}} {{time}} {{package}} 를 바꿔 넣습니다.",
                 "POSTs to any URL (n8n, Make, Home Assistant, your server). Placeholders: {{app_name}} {{sender}} {{text}} {{time}} {{package}}")));
-        wh.addView(ui.label("URL"));
+        whFields.addView(ui.label("URL"));
         whUrl = ui.input("https://example.com/hook", false, false, false);
         whUrl.setInputType(InputType.TYPE_TEXT_VARIATION_URI);
-        wh.addView(whUrl);
-        wh.addView(ui.label(L.t("헤더 (한 줄에 하나, 이름: 값)", "Headers (one per line, Name: value)")));
+        whFields.addView(whUrl);
+        whFields.addView(ui.label(L.t("헤더 (한 줄에 하나, 이름: 값)", "Headers (one per line, Name: value)")));
         whHeaders = ui.input("Authorization: Bearer …", false, true, true);
-        wh.addView(whHeaders);
-        wh.addView(ui.label(L.t("본문 형식", "Body template")));
+        whFields.addView(whHeaders);
+        whFields.addView(ui.label(L.t("본문 형식", "Body template")));
         whBody = ui.input("", false, true, true);
-        wh.addView(whBody);
-        wh.addView(ui.ghost(L.t("기본 형식으로 되돌리기", "Reset to default"), v -> whBody.setText(Prefs.DEFAULT_WEBHOOK_BODY)));
+        whFields.addView(whBody);
+        whFields.addView(ui.ghost(L.t("기본 형식으로 되돌리기", "Reset to default"), v -> whBody.setText(Prefs.DEFAULT_WEBHOOK_BODY)));
         page.addView(wh);
 
         LinearLayout sv = ui.card();
         srvOn = ui.toggle(L.t("Joy Bridge 서버 (AI 비서)", "Joy Bridge server (AI assistant)"));
         sv.addView(srvOn);
-        sv.addView(ui.small(L.t("내 컴퓨터에 서버를 설치하면 AI가 요약하고 일정·답장 초안까지 만들어 줍니다. 서버에서 받은 설정 코드를 붙여넣으세요.",
+        sv.addView(ui.small(L.t("Joy Bridge 서버를 설치한 경우에만 (깃허브 안내). 설치가 끝나면 설정 코드가 텔레그램으로 옵니다. 다시 받으려면 서버에서 ‘bash manage.sh code’.",
+                "Only if you installed the Joy Bridge server (see GitHub). The setup code arrives in Telegram when the install finishes; to get it again, run ‘bash manage.sh code’ on the server.")));
+        svFields = ui.column(0, 0);
+        sv.addView(svFields);
+        svFields.addView(ui.small(L.t("내 컴퓨터에 서버를 설치하면 AI가 요약하고 일정·답장 초안까지 만들어 줍니다. 서버에서 받은 설정 코드를 붙여넣으세요.",
                 "Install the server on your own computer and AI will summarize and draft replies. Paste the setup code from the server.")));
-        sv.addView(ui.primary(L.t("설정 코드 붙여넣기", "Paste setup code"), v -> pasteCode()));
-        sv.addView(ui.label(L.t("서버 주소 (한 줄에 하나, 위에서부터 시도)", "Server URLs (one per line, tried in order)")));
+        svFields.addView(ui.primary(L.t("설정 코드 붙여넣기", "Paste setup code"), v -> pasteCode()));
+        svFields.addView(ui.label(L.t("서버 주소 (한 줄에 하나, 위에서부터 시도)", "Server URLs (one per line, tried in order)")));
         srvUrls = ui.input("http://192.168.0.10:8077/notify", false, true, true);
-        sv.addView(srvUrls);
-        sv.addView(ui.label(L.t("토큰", "Token")));
+        svFields.addView(srvUrls);
+        svFields.addView(ui.label(L.t("토큰", "Token")));
         srvToken = ui.input("", true, false, false);
-        sv.addView(srvToken);
+        svFields.addView(srvToken);
         page.addView(sv);
 
         // ── 02 앱과 규칙 ──
@@ -210,11 +220,12 @@ public class MainActivity extends Activity {
         page.addView(c);
     }
 
-    @Override protected void onResume() { super.onResume(); refresh(); }
+    @Override protected void onResume() { super.onResume(); load(); refresh(); }  // 튜토리얼에서 입력한 값 반영
     @Override protected void onPause() { save(); super.onPause(); }
 
     // ── 저장/불러오기 ──
     private void load() {
+        loading = true;
         master.setChecked(!Prefs.p(this).contains("enabled_master") || Prefs.b(this, "enabled_master"));
         tgOn.setChecked(Prefs.b(this, "tg_on"));
         tgToken.setText(Prefs.s(this, "tg_token"));
@@ -232,7 +243,8 @@ public class MainActivity extends Activity {
         qStart.setText(String.valueOf(Prefs.i(this, "quiet_start", 23)));
         qEnd.setText(String.valueOf(Prefs.i(this, "quiet_end", 7)));
         for (Switch s : new Switch[]{tgOn, whOn, srvOn, quietOn})
-            s.setOnCheckedChangeListener((v, on) -> { save(); refresh(); });
+            s.setOnCheckedChangeListener((v, on) -> { if (loading) return; save(); refresh(); });
+        loading = false;
     }
 
     private void save() {
@@ -260,6 +272,8 @@ public class MainActivity extends Activity {
 
     private void refresh() {
         if (status == null) return;
+        whFields.setVisibility(whOn.isChecked() ? View.VISIBLE : View.GONE);
+        svFields.setVisibility(srvOn.isChecked() ? View.VISIBLE : View.GONE);
         String enabled = Settings.Secure.getString(getContentResolver(), "enabled_notification_listeners");
         boolean granted = enabled != null && enabled.contains(getPackageName());
         List<String> dests = new ArrayList<>();
@@ -286,15 +300,32 @@ public class MainActivity extends Activity {
     private void findChat() {
         String tok = tgToken.getText().toString().trim();
         if (tok.isEmpty()) { toast(L.t("봇 토큰을 먼저 넣으세요", "Enter the bot token first")); return; }
-        toast(L.t("찾는 중…", "Searching…"));
+        save();
+        toast(L.t("확인 중…", "Checking…"));
         new Thread(() -> {
-            String r = Sender.findTelegramChat(tok);
+            String bot = Sender.botName(tok);
             runOnUiThread(() -> {
-                if (r.startsWith("ERR:")) { alert(L.t("chat ID", "Chat ID"), r.substring(4)); return; }
-                tgChat.setText(r);
-                tgOn.setChecked(true);
-                save(); refresh();
-                alert(L.t("찾았습니다", "Found"), L.t("chat ID ", "Chat ID ") + r + L.t(" 를 넣었습니다. 테스트를 보내 보세요.", " filled in. Send a test."));
+                if (bot.startsWith("ERR:")) { alert(L.t("chat ID", "Chat ID"), bot.substring(4)); return; }
+                AlertDialog wait = new AlertDialog.Builder(this)
+                        .setTitle(L.t("봇 확인됨: ", "Bot confirmed: ") + bot)
+                        .setMessage(L.t("기다리는 중… 텔레그램에서 ‘시작’을 누르세요 (최대 60초)", "Waiting… tap START in Telegram (up to 60 s)"))
+                        .setPositiveButton(L.t("내 봇 열기", "Open my bot"), null)
+                        .setNegativeButton(L.t("닫기", "Close"), null)
+                        .create();
+                wait.setOnShowListener(d -> wait.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener(v -> open(Sender.botLink(bot))));
+                wait.show();
+                new Thread(() -> {
+                    String r = Sender.findTelegramChat(tok, 60);
+                    runOnUiThread(() -> {
+                        if (isFinishing()) return;
+                        wait.dismiss();
+                        if (r.startsWith("ERR:")) { alert(L.t("chat ID", "Chat ID"), r.substring(4)); return; }
+                        tgChat.setText(r);
+                        tgOn.setChecked(true);
+                        save(); refresh();
+                        alert(L.t("찾았습니다", "Found"), L.t("chat ID ", "Chat ID ") + r + L.t(" 를 넣었습니다. 테스트를 보내 보세요.", " filled in. Send a test."));
+                    });
+                }).start();
             });
         }).start();
     }
@@ -340,37 +371,7 @@ public class MainActivity extends Activity {
         toast(L.t("설정을 가져왔습니다", "Settings imported"));
     }
 
-    private void pickApps() {
-        PackageManager pm = getPackageManager();
-        Intent launcher = new Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER);
-        Set<String> seen = new HashSet<>();
-        List<String[]> rows = new ArrayList<>();
-        for (Map.Entry<String, String> e : Prefs.PRESETS.entrySet()) {
-            rows.add(new String[]{"★ " + Prefs.label(this, e.getKey()), e.getKey()});
-            seen.add(e.getKey());
-        }
-        List<String[]> others = new ArrayList<>();
-        for (ResolveInfo ri : pm.queryIntentActivities(launcher, 0)) {
-            String pkg = ri.activityInfo.packageName;
-            if (seen.add(pkg) && !pkg.equals(getPackageName())) others.add(new String[]{ri.loadLabel(pm).toString(), pkg});
-        }
-        Collections.sort(others, (a, c) -> a[0].compareToIgnoreCase(c[0]));
-        rows.addAll(others);
-        Set<String> on = Prefs.apps(this);
-        String[] labels = new String[rows.size()];
-        boolean[] checked = new boolean[rows.size()];
-        for (int i = 0; i < rows.size(); i++) { labels[i] = rows.get(i)[0]; checked[i] = on.contains(rows.get(i)[1]); }
-        new AlertDialog.Builder(this)
-                .setTitle(L.t("알림을 보낼 앱  (★ 자주 쓰는 앱)", "Apps to forward  (★ popular)"))
-                .setMultiChoiceItems(labels, checked, (d, w, isOn) -> checked[w] = isOn)
-                .setPositiveButton("OK", (d, w) -> {
-                    Set<String> sel = new HashSet<>();
-                    for (int i = 0; i < rows.size(); i++) if (checked[i]) sel.add(rows.get(i)[1]);
-                    Prefs.setApps(this, sel);
-                    refresh();
-                })
-                .setNegativeButton(L.t("취소", "Cancel"), null).show();
-    }
+    private void pickApps() { AppPicker.show(this, this::refresh); }
 
     // ── 도우미 ──
     private String clip() {

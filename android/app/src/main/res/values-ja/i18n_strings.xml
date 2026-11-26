@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- 자동 생성: i18n/build_strings.py (ja) — 직접 고치지 말고 i18n/ja.txt 를 고치세요 -->
 <resources>
+    <string name="t_b7959dac">転送するアプリ（★ よく使うアプリ）</string>
+    <string name="t_51bac044">キャンセル</string>
     <string name="t_2a9a34ab">無料 · オープンソース</string>
     <string name="t_681910ba">通知を、\n好きな場所へ。</string>
     <string name="t_a23b4d20">カカオトーク・SMS・メッセンジャーの通知をTelegramや自分のサーバーへ転送します。広告も期間制限もありません。</string>
@@ -15,11 +17,13 @@
     <string name="t_8d612e97">下のボタンで自動入力</string>
     <string name="t_ce747fa3">chat IDを探す</string>
     <string name="t_871def9f">Webhook（上級）</string>
+    <string name="t_d6d63697">任意 — Telegramだけなら オフのままで。URLは n8n・Make・Home Assistant で「Webhook」トリガーを作ると表示されるアドレスです。</string>
     <string name="t_aa562900">任意のURLへPOSTします（n8n、Make、Home Assistant、自分のサーバーなど）。置換: {{app_name}} {{sender}} {{text}} {{time}} {{package}}</string>
     <string name="t_1025a02b">ヘッダー（1行に1つ、名前: 値）</string>
     <string name="t_128198ba">本文テンプレート</string>
     <string name="t_0dc541d5">デフォルトに戻す</string>
     <string name="t_40bc912f">Joy Bridgeサーバー（AIアシスタント）</string>
+    <string name="t_e44f8339">Joy Bridgeサーバーを入れた人だけ（GitHub参照）。インストールが終わると設定コードがTelegramに届きます。再取得はサーバーで「bash manage.sh code」。</string>
     <string name="t_0433f811">自分のコンピューターにサーバーを入れると、AIが要約し返信の下書きまで作ります。サーバーの設定コードを貼り付けてください。</string>
     <string name="t_047b5eae">設定コードを貼り付け</string>
     <string name="t_b02795fb">サーバーURL（1行に1つ、上から順に試行）</string>
@@ -72,8 +76,12 @@
     <string name="t_7e6268cd">"待機中: "</string>
     <string name="t_470d0c03">アプリが選ばれていません。</string>
     <string name="t_6cdb967c">先にボットトークンを入力してください</string>
-    <string name="t_16a69772">検索中…</string>
+    <string name="t_26643376">確認中…</string>
     <string name="t_246063be">chat ID</string>
+    <string name="t_02e3ef8c">"ボット確認済み: "</string>
+    <string name="t_063fc5e0">待機中… Telegramで「開始」(START)を押してください（最大60秒）</string>
+    <string name="t_da927aa4">自分のボットを開く</string>
+    <string name="t_d2c0aec0">閉じる</string>
     <string name="t_914ff472">見つかりました</string>
     <string name="t_c59131ad">"chat ID "</string>
     <string name="t_2c2cdac0">" を入力しました。テストを送ってみてください。"</string>
@@ -86,8 +94,6 @@
     <string name="t_757c15a0">設定をクリップボードにコピーしました。\n⚠ ボットトークンなどの秘密情報が含まれます。他人に送らないでください。</string>
     <string name="t_9ae2cb2b">インポート</string>
     <string name="t_b7e23c43">設定をインポートしました</string>
-    <string name="t_b7959dac">転送するアプリ（★ よく使うアプリ）</string>
-    <string name="t_51bac044">キャンセル</string>
     <string name="t_b8315d6c">クリップボードが空です。</string>
     <string name="t_73b387e1">設定コードではありません。\'JOYBRIDGE1:\' で始まるコードをコピーしてください。</string>
     <string name="t_d37c72f7">設定コードを読み取れませんでした。</string>
@@ -106,9 +112,9 @@
     <string name="t_12803f21">トークンが違います — 設定コードを再取得してください</string>
     <string name="t_f2678fd3">サーバーに接続できません</string>
     <string name="t_3ce656b2">ボットトークンが違います。</string>
-    <string name="t_d61b15f4">このボットは別のプログラムが使用中です。Joy Bridge専用のボットを新しく作ってください。</string>
     <string name="t_865e2e93">インターネット接続を確認してください。</string>
-    <string name="t_115e2e81">メッセージが見つかりません。Telegramでボットに何か送ってから、もう一度試してください。</string>
+    <string name="t_0fcae5ac">別のプログラム（Hermes・OpenClaw・サーバーなど）がこのボットのメッセージを先に読んでいるため見つかりません。Joy Bridge専用のボットを新しく作るか、chat IDを直接入力してください。</string>
+    <string name="t_84be0787">60秒以内に「開始」が届きませんでした。ボットを開いて「開始」（または何か）を送り、もう一度押してください。</string>
     <string name="t_dbc13d42">まだ記録がありません。</string>
     <string name="t_5844fa43">スキップ</string>
     <string name="t_cdfc6e09">戻る</string>
@@ -132,13 +138,11 @@
     <string name="t_740b6890">/newbot を送る</string>
     <string name="t_4198df2c">名前を決め、次に「bot」で終わるユーザー名を決める\n例: myhome_alert_bot</string>
     <string name="t_99c38573">届いたトークン 123456789:AA… を長押ししてコピー</string>
+    <string name="t_ad509afe">この画面に戻り「貼り付け · 確認」を押す</string>
     <string name="t_f195aeed">\@BotFather を開く</string>
     <string name="t_9705f9be">⚠ トークンはパスワードと同じです。絶対に他人に送らないでください。</string>
-    <string name="t_f376632d">トークンを入れて、\n自分を見つけさせる。</string>
-    <string name="t_6866c0c7">設定画面の「01 · 送り先」で行います。</string>
-    <string name="t_68c8a80c">コピーしたトークンを「ボットトークン」に貼り付け</string>
-    <string name="t_0b962d9d">Telegramで作ったボットを開き「開始」または何かを送信</string>
-    <string name="t_8f412d5f">Joy Bridgeに戻り「chat IDを探す」→ 数字が自動で入ります</string>
+    <string name="t_53cb4327">ボットに\n自分を見つけさせる。</string>
+    <string name="t_4ad53e39">ボタン2回で完了: ボットを開いて、Joy Bridgeに見つけさせます。</string>
     <string name="t_ca96bc1f">見つからないときは ② をやり直し、数秒後にもう一度。</string>
     <string name="t_7f0c314b">送るアプリを\n選ぶ。</string>
     <string name="t_7c8e16b1">「02 · アプリとルール」です。最初はカカオトークとSMSがオンです。</string>
@@ -153,12 +157,20 @@
     <string name="t_5cedf340">Joy Bridgeを「制限なし」に。しないとスマホがアプリを休止させます。</string>
     <string name="t_68f1b5b0">テストを1回、\nそれで完了。</string>
     <string name="t_b639983f">「04 · 確認」の「保存してテスト送信」を押してください。</string>
-    <string name="t_45cb3322">テスト送信</string>
-    <string name="t_9481173c">数秒</string>
-    <string name="t_4a3c7d5b">Telegramに届く ✓</string>
     <string name="t_8a1b40b2">届いたら設定完了。これからはチャットがTelegramにも届きます。</string>
     <string name="t_d9737c4e">届かない？「最近の送信履歴」で理由を確認してください。</string>
     <string name="t_4aac274c">AI要約や返信の下書きも欲しいなら、無料サーバーをどうぞ（GitHubを参照）。</string>
     <string name="t_d6f6fd5c">サーバー設定ガイド</string>
     <string name="t_b84d7715">設定画面の一番上「チュートリアル」からいつでも見直せます。</string>
+    <string name="t_9384b4a7">貼り付け · 確認</string>
+    <string name="t_4b80f54c">先に前のページでボットトークンを確認してください。</string>
+    <string name="t_fe5e7421">Telegramで「開始」（または何か送信）を押してから戻り、② を押してください。</string>
+    <string name="t_1cc002f1">chat IDを自動で探す</string>
+    <string name="t_f68a4602">"保存しました — chat ID "</string>
+    <string name="t_39544428">chat ID（直接入力も可）</string>
+    <string name="t_91c710ad">"選択中: "</string>
+    <string name="t_f9ea16fb">○ まだ許可されていません</string>
+    <string name="t_54d40567">✓ バッテリー: 制限なし</string>
+    <string name="t_278dc124">○ バッテリー: 制限される可能性あり</string>
+    <string name="t_45cb3322">テスト送信</string>
 </resources>

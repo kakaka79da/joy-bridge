@@ -185,24 +185,50 @@ final class Sender {
     }
 
     /** 텔레그램 chat ID 찾기 — 봇에게 보낸 가장 최근 1:1 메시지에서 */
-    static String findTelegramChat(String token) {
-        Http h = Http.get("https://api.telegram.org/bot" + token + "/getUpdates?limit=20");
+    /** getMe — 성공하면 "@봇아이디", 실패하면 "ERR:이유" */
+    static String botName(String token) {
+        Http h = Http.get("https://api.telegram.org/bot" + token + "/getMe");
         if (h.code == 401 || h.code == 404) return "ERR:" + L.t("봇 토큰이 틀렸습니다.", "Wrong bot token.");
-        if (h.code == 409) return "ERR:" + L.t("이 봇은 다른 프로그램이 쓰고 있습니다. Joy Bridge 전용 봇을 새로 만드세요.",
-                "This bot is used by another program. Create a new bot just for Joy Bridge.");
         if (!h.ok()) return "ERR:" + L.t("인터넷 연결을 확인하세요.", "Check your internet connection.");
-        try {
-            JSONArray res = new JSONObject(h.body).getJSONArray("result");
-            for (int i = res.length() - 1; i >= 0; i--) {
-                JSONObject m = res.getJSONObject(i).optJSONObject("message");
-                if (m == null) continue;
-                JSONObject chat = m.getJSONObject("chat");
-                if ("private".equals(chat.optString("type"))) return String.valueOf(chat.getLong("id"));
-            }
-        } catch (Exception ignored) { }
-        return "ERR:" + L.t("봇에게 받은 메시지가 없습니다. 텔레그램에서 봇에게 아무 말이나 보낸 뒤 다시 누르세요.",
-                "No message found. Send any message to your bot in Telegram, then try again.");
+        try { return "@" + new JSONObject(h.body).getJSONObject("result").getString("username"); }
+        catch (Exception e) { return "ERR:" + L.t("봇 토큰이 틀렸습니다.", "Wrong bot token."); }
     }
+
+    /**
+     * 봇에게 온 1:1 대화를 최대 waitSec 초 동안 기다리며 찾는다 (long polling).
+     * 사용자가 버튼을 먼저 누르고 그다음 텔레그램에서 '시작'을 눌러도 잡힌다.
+     */
+    static String findTelegramChat(String token, int waitSec) {
+        String bot = botName(token);
+        if (bot.startsWith("ERR:")) return bot;
+        long end = System.currentTimeMillis() + waitSec * 1000L;
+        do {
+            Http h = Http.get("https://api.telegram.org/bot" + token + "/getUpdates?limit=50&timeout=8");
+            if (h.code == 401 || h.code == 404) return "ERR:" + L.t("봇 토큰이 틀렸습니다.", "Wrong bot token.");
+            if (h.code == 409) return "ERR:" + L.t(
+                    "다른 프로그램(Hermes·OpenClaw·서버 등)이 이 봇의 메시지를 먼저 읽고 있어 찾을 수 없습니다. Joy Bridge 전용 봇을 새로 만들거나 chat ID를 직접 입력하세요.",
+                    "Another program (e.g. Hermes, OpenClaw or a server) is reading this bot, so Joy Bridge can't see your message. Make a new bot just for Joy Bridge, or type the chat ID yourself.");
+            if (h.ok()) {
+                try {
+                    JSONArray res = new JSONObject(h.body).getJSONArray("result");
+                    for (int i = res.length() - 1; i >= 0; i--) {
+                        JSONObject u = res.getJSONObject(i);
+                        for (String f : new String[]{"message", "edited_message", "my_chat_member"}) {
+                            JSONObject m = u.optJSONObject(f);
+                            JSONObject chat = m == null ? null : m.optJSONObject("chat");
+                            if (chat != null && "private".equals(chat.optString("type"))) return String.valueOf(chat.getLong("id"));
+                        }
+                    }
+                } catch (Exception ignored) { }
+            } else {
+                try { Thread.sleep(1500); } catch (InterruptedException e) { break; }
+            }
+        } while (System.currentTimeMillis() < end);
+        return "ERR:" + L.t("60초 안에 ‘시작’이 오지 않았습니다. 봇을 열고 ‘시작’(또는 ‘안녕’)을 보낸 뒤 다시 눌러 보세요.",
+                "No START found within 60 seconds. Open your bot, tap START (or send ‘hi’), then try again.");
+    }
+
+    static String botLink(String bot) { return "https://t.me/" + bot.replace("@", "") + "?start=joybridge"; }
 
     // ── 대기열 ──
     private static void enqueue(Context c, String d, JSONObject ev) {

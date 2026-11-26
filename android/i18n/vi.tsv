@@ -1,0 +1,182 @@
+t_2a9a34ab	Miễn phí · Mã nguồn mở
+t_681910ba	Thông báo của bạn,⏎đến nơi bạn muốn.
+t_a23b4d20	Chuyển thông báo KakaoTalk, SMS và ứng dụng nhắn tin sang Telegram hoặc máy chủ của riêng bạn. Không quảng cáo, không giới hạn thời gian.
+t_1d7e820b	Lần đầu dùng? Hướng dẫn (5 phút)
+t_ffbfc071	Đang bật chuyển tiếp
+t_b85ab17d	Nơi nhận
+t_cf1d275d	Gửi đến đâu
+t_5e34e14a	Một nơi là đủ. Lần đầu? Hãy bắt đầu với Telegram — không cần máy chủ.
+t_4867e6b9	Gửi thẳng tới Telegram
+t_2fb083a9	① Trong Telegram mở @BotFather → /newbot⏎② Dán token của bot vào bên dưới⏎③ Gửi tin bất kỳ cho bot rồi chạm ‘Tìm chat ID’
+t_99382a10	Token bot
+t_8d612e97	Chạm nút tìm bên dưới
+t_ce747fa3	Tìm chat ID
+t_871def9f	Webhook (nâng cao)
+t_aa562900	Gửi POST tới URL bất kỳ (n8n, Make, Home Assistant, máy chủ của bạn). Biến: {{app_name}} {{sender}} {{text}} {{time}} {{package}}
+t_1025a02b	Header (mỗi dòng một cái, Tên: giá trị)
+t_128198ba	Mẫu nội dung
+t_0dc541d5	Khôi phục mặc định
+t_40bc912f	Máy chủ Joy Bridge (trợ lý AI)
+t_0433f811	Cài máy chủ trên máy tính của bạn để AI tóm tắt và soạn nháp trả lời. Dán mã cài đặt từ máy chủ.
+t_047b5eae	Dán mã cài đặt
+t_b02795fb	URL máy chủ (mỗi dòng một cái, thử theo thứ tự)
+t_9ef68e3f	Token
+t_154e1e32	Gửi gì
+t_0c59106c	Ứng dụng & quy tắc
+t_192cacf9	Chọn ứng dụng
+t_47501836	Từ loại trừ — có thì không gửi (cách nhau bằng dấu phẩy)
+t_93a3b481	mã xác minh
+t_cb29c0de	Từ bắt buộc — để trống = tất cả, nếu không chỉ gửi khi có
+t_e63355bd	vd: họp,hạn chót
+t_a6bd9e1e	Giờ yên lặng (gửi không âm thanh)
+t_71c5862b	giờ đến
+t_916b06e7	giờ
+t_b6eb55c8	Cài đặt một lần
+t_ab7143b8	Quyền
+t_5060dfd3	① Cho phép truy cập thông báo
+t_6f65d1ca	Nếu bị chặn là ‘cài đặt bị hạn chế’: Cài đặt → Ứng dụng → Joy Bridge → ⋮ (góc trên) → Cho phép cài đặt bị hạn chế → thử lại ①
+t_6632933b	② Loại khỏi tối ưu hóa pin
+t_370fd275	Đặt Joy Bridge là ‘Không hạn chế’. Nếu không, điện thoại có thể cho ứng dụng ngủ và bỏ lỡ thông báo.
+t_fd4f8317	Kiểm tra
+t_1cf913e3	Thử & lịch sử
+t_7291d041	Lưu & gửi thử
+t_86a89067	50 lần gửi gần nhất
+t_ab10df8b	Xuất cài đặt (bộ nhớ tạm)
+t_6f080975	Nhập cài đặt (bộ nhớ tạm)
+t_82a6cf13	Ví dụ
+t_75d5db7a	Mọi người dùng thế nào
+t_4302ea6b	Không bỏ lỡ tin nhắn gia đình
+t_55172676	Bật Telegram → ứng dụng: KakaoTalk → từ bắt buộc: Mẹ,Bố. Xem trên laptop khi đang họp.
+t_6729f78c	SMS điện thoại công ty sang điện thoại riêng
+t_63ac8e42	Cài trên điện thoại công ty → bật Telegram → ứng dụng: Tin nhắn. Vẫn nhận SMS khi để máy ở nhà.
+t_23e55a96	Kết nối trợ lý AI
+t_705bd2ac	Cài máy chủ → dán mã cài đặt. AI tóm tắt email, tin nhắn và soạn nháp trả lời trong Telegram.
+t_a1efe945	Tác giả · Ủng hộ
+t_da772391	Bởi mkang · Giấy phép MIT · phiên bản 
+t_645c49ef	Nếu thấy hữu ích, hãy mời tôi một ly cà phê. Tiền ủng hộ dùng để duy trì ứng dụng, máy chủ, cải tiến phần cứng, viết tài liệu và duy trì dự án.
+t_f9a12753	KakaoPay (Hàn Quốc)
+t_83dfdfa4	Liên hệ
+t_558f85a1	Mã nguồn · Chính sách quyền riêng tư
+t_fcbdeb27	Ủng hộ là tự nguyện, không phải mua hàng hay đăng ký. Ứng dụng không bao giờ gửi thông báo của bạn cho nhà phát triển.
+t_5a17fb51	Đã cấp quyền truy cập thông báo
+t_6e9bff9f	Cần quyền truy cập thông báo → bước 03
+t_34d8cb6d	Chưa có nơi nhận → bước 01
+t_a61e492b	Đang gửi đến: 
+t_022a5f43	Chưa chọn ứng dụng → bước 02
+t_af5b1081	Ứng dụng: 
+t_59bf0406	Gần nhất: 
+t_0a6111dd	chưa có
+t_7e6268cd	Đang chờ: 
+t_470d0c03	Chưa chọn ứng dụng nào.
+t_6cdb967c	Hãy nhập token bot trước
+t_16a69772	Đang tìm…
+t_246063be	Chat ID
+t_914ff472	Đã tìm thấy
+t_c59131ad	Chat ID 
+t_2c2cdac0	 đã được điền. Hãy gửi thử.
+t_ada53c71	Mã cài đặt
+t_386534ec	Đã áp dụng cài đặt máy chủ
+t_1c9d89f5	Đang gửi…
+t_180fe928	Kết quả gửi thử
+t_96a90d10	Lần gửi gần đây
+t_0b03f2c9	Đã xuất
+t_757c15a0	Đã sao chép cài đặt.⏎⚠ Có chứa bí mật như token bot. Đừng chia sẻ.
+t_9ae2cb2b	Nhập
+t_b7e23c43	Đã nhập cài đặt
+t_b7959dac	Ứng dụng cần chuyển  (★ phổ biến)
+t_51bac044	Hủy
+t_b8315d6c	Bộ nhớ tạm đang trống.
+t_73b387e1	Không phải mã cài đặt. Hãy sao chép mã bắt đầu bằng 'JOYBRIDGE1:'.
+t_d37c72f7	Không đọc được mã cài đặt.
+t_86e9f940	Không phải tệp cài đặt Joy Bridge.
+t_d0937175	Không đọc được cài đặt.
+t_fd3109b1	Kiểm tra kết nối. Thấy tin này là đã chạy!
+t_03ea311d	Chưa bật nơi nhận nào. Hãy bật một nơi ở bước 01.
+t_fd45428c	Telegram
+t_45c92eca	Webhook
+t_5dc1d0c0	Máy chủ
+t_bac42aa9	đã gửi
+t_621d2db2	sai token bot
+t_0b589101	sai chat ID, hoặc bạn chưa nhắn cho bot
+t_ed46f7d2	không có kết nối
+t_dc0034db	đã gửi → 
+t_12803f21	sai token — lấy mã cài đặt mới
+t_f2678fd3	không kết nối được máy chủ
+t_3ce656b2	Sai token bot.
+t_d61b15f4	Bot này đang được chương trình khác dùng. Hãy tạo bot mới chỉ dành cho Joy Bridge.
+t_865e2e93	Hãy kiểm tra kết nối internet.
+t_115e2e81	Không tìm thấy tin nhắn. Gửi gì đó cho bot trong Telegram rồi thử lại.
+t_dbc13d42	Chưa có bản ghi nào.
+t_5844fa43	Bỏ qua
+t_cdfc6e09	Quay lại
+t_7a671ef5	Hướng dẫn · 
+t_def9cb9f	Bắt đầu
+t_a41dbf02	Tiếp
+t_91edfc81	Cây cầu cho⏎thông báo của bạn.
+t_f0e640f2	Sao chép thông báo trên điện thoại sang Telegram hoặc máy chủ của bạn.
+t_a00e1f3c	KakaoTalk · SMS
+t_ba163d2b	Telegram · máy chủ của bạn
+t_cfa6377b	Thời gian
+t_fd7b41ce	Khoảng 5 phút
+t_0f2b0ba6	Bạn cần
+t_eea20e7d	Telegram (nơi bạn đọc thông báo)
+t_b8143bc2	Chi phí
+t_3fe0eddf	Miễn phí · không quảng cáo · không giới hạn
+t_175f6a4f	Thông báo chỉ đi đến nơi bạn chọn. Không gửi gì cho nhà phát triển.
+t_13d4cee6	Tạo bot Telegram⏎của riêng bạn.
+t_fbe75479	Đây là hộp thư cho thông báo của bạn. Chỉ làm một lần.
+t_964508ad	Mở @BotFather bằng nút bên dưới
+t_740b6890	Gửi /newbot
+t_4198df2c	Đặt tên, rồi tên người dùng kết thúc bằng ‘bot’⏎vd: nhacuatoi_baotin_bot
+t_99c38573	Nhấn giữ token 123456789:AA… và sao chép
+t_f195aeed	Mở @BotFather
+t_9705f9be	⚠ Token giống như mật khẩu. Tuyệt đối đừng chia sẻ.
+t_f376632d	Dán token,⏎để nó tìm ra bạn.
+t_6866c0c7	Trong màn hình cài đặt, mục ‘01 · Nơi nhận’.
+t_68c8a80c	Dán token vào ‘Token bot’
+t_0b962d9d	Trong Telegram mở bot mới và chạm Bắt đầu hoặc gửi gì đó
+t_8f412d5f	Quay lại đây, chạm ‘Tìm chat ID’ → tự động điền
+t_ca96bc1f	Nếu không tìm thấy, làm lại ② và thử sau vài giây.
+t_7f0c314b	Chọn⏎ứng dụng.
+t_7c8e16b1	Mục ‘02 · Ứng dụng & quy tắc’. KakaoTalk và SMS được bật sẵn.
+t_40691858	‘Chọn ứng dụng’ → đánh dấu các ứng dụng phổ biến ★
+t_e9bb7295	Từ loại trừ: mã xác minh và quảng cáo đã được lọc sẵn
+t_b915f286	Từ bắt buộc: chỉ chuyển khi có các từ này⏎vd: Mẹ,Bố,sếp
+t_f4681585	Dùng ‘Giờ yên lặng’ để nhận không âm thanh ban đêm
+t_2d943c28	Cấp hai⏎quyền.
+t_d022f98f	Điện thoại phải cho phép Joy Bridge đọc thông báo. Làm ngay tại đây.
+t_13ee6816	① Truy cập thông báo → bật Joy Bridge
+t_f90c5a28	Bị chặn là ‘cài đặt bị hạn chế’?⏎Cài đặt → Ứng dụng → Joy Bridge → ⋮ → ‘Cho phép cài đặt bị hạn chế’ → thử lại ①
+t_5cedf340	Đặt Joy Bridge là ‘Không hạn chế’, nếu không điện thoại có thể cho nó ngủ.
+t_68f1b5b0	Gửi thử một lần,⏎thế là xong.
+t_b639983f	Chạm ‘Lưu & gửi thử’ trong mục ‘04 · Kiểm tra’.
+t_45cb3322	Gửi thử
+t_9481173c	vài giây
+t_4a3c7d5b	Đến Telegram ✓
+t_8a1b40b2	Đã nhận được là xong. Tin nhắn mới cũng sẽ hiện trong Telegram.
+t_d9737c4e	Không có gì? Xem lý do trong ‘Lần gửi gần đây’.
+t_4aac274c	Muốn AI tóm tắt và soạn nháp trả lời? Cài máy chủ miễn phí (xem GitHub).
+t_d6f6fd5c	Hướng dẫn cài máy chủ
+t_b84d7715	Mở lại bất cứ lúc nào từ ‘Hướng dẫn’ ở đầu màn hình cài đặt.
+t_d6d63697	Tùy chọn — để tắt nếu bạn chỉ dùng Telegram. URL là địa chỉ n8n, Make hoặc Home Assistant đưa ra khi bạn tạo trigger “Webhook”.
+t_e44f8339	Chỉ khi bạn đã cài máy chủ Joy Bridge (xem GitHub). Mã cài đặt được gửi qua Telegram khi cài xong; muốn lấy lại, chạy ‘bash manage.sh code’ trên máy chủ.
+t_26643376	Đang kiểm tra…
+t_02e3ef8c	Đã xác nhận bot: 
+t_063fc5e0	Đang chờ… chạm BẮT ĐẦU (START) trong Telegram (tối đa 60 giây)
+t_da927aa4	Mở bot của tôi
+t_d2c0aec0	Đóng
+t_0fcae5ac	Một chương trình khác (vd: Hermes, OpenClaw hoặc máy chủ) đang đọc bot này nên Joy Bridge không thấy tin nhắn của bạn. Hãy tạo bot mới chỉ cho Joy Bridge, hoặc tự nhập chat ID.
+t_84be0787	Không nhận được BẮT ĐẦU trong 60 giây. Mở bot, chạm BẮT ĐẦU (hoặc gửi ‘chào’) rồi thử lại.
+t_ad509afe	Quay lại đây và chạm ‘Dán & kiểm tra’
+t_53cb4327	Để bot⏎tìm ra bạn.
+t_4ad53e39	Chỉ hai lần chạm: mở bot, rồi để Joy Bridge tìm ra bạn.
+t_9384b4a7	Dán & kiểm tra
+t_4b80f54c	Hãy kiểm tra token bot ở trang trước.
+t_fe5e7421	Trong Telegram chạm BẮT ĐẦU (hoặc gửi gì đó), quay lại và chạm ②.
+t_1cc002f1	Tự động tìm chat ID
+t_f68a4602	Đã lưu — chat ID 
+t_39544428	Chat ID (có thể tự nhập)
+t_91c710ad	Đang chọn: 
+t_f9ea16fb	○ Chưa được phép
+t_54d40567	✓ Pin: không hạn chế
+t_278dc124	○ Pin: có thể bị hạn chế

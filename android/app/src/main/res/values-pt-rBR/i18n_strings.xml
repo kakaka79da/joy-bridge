@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- 자동 생성: i18n/build_strings.py (pt-BR) — 직접 고치지 말고 i18n/pt-BR.txt 를 고치세요 -->
 <resources>
+    <string name="t_b7959dac">Apps para encaminhar  (★ populares)</string>
+    <string name="t_51bac044">Cancelar</string>
     <string name="t_2a9a34ab">Grátis · Código aberto</string>
     <string name="t_681910ba">Suas notificações,\nonde você quiser.</string>
     <string name="t_a23b4d20">Encaminha notificações do KakaoTalk, SMS e mensageiros para o Telegram ou seu próprio servidor. Sem anúncios, sem limite de tempo.</string>
@@ -15,11 +17,13 @@
     <string name="t_8d612e97">Toque em encontrar abaixo</string>
     <string name="t_ce747fa3">Encontrar chat ID</string>
     <string name="t_871def9f">Webhook (avançado)</string>
+    <string name="t_d6d63697">Opcional — deixe desligado se só usa o Telegram. A URL é a que o n8n, o Make ou o Home Assistant mostram ao criar um gatilho “Webhook”.</string>
     <string name="t_aa562900">Faz POST para qualquer URL (n8n, Make, Home Assistant, seu servidor). Marcadores: {{app_name}} {{sender}} {{text}} {{time}} {{package}}</string>
     <string name="t_1025a02b">Cabeçalhos (um por linha, Nome: valor)</string>
     <string name="t_128198ba">Modelo do corpo</string>
     <string name="t_0dc541d5">Restaurar padrão</string>
     <string name="t_40bc912f">Servidor Joy Bridge (assistente de IA)</string>
+    <string name="t_e44f8339">Só se você instalou o servidor Joy Bridge (veja o GitHub). O código chega no Telegram ao fim da instalação; para pegar de novo, rode ‘bash manage.sh code’ no servidor.</string>
     <string name="t_0433f811">Instale o servidor no seu computador e a IA vai resumir e rascunhar respostas. Cole o código de configuração do servidor.</string>
     <string name="t_047b5eae">Colar código de configuração</string>
     <string name="t_b02795fb">URLs do servidor (uma por linha, em ordem)</string>
@@ -72,8 +76,12 @@
     <string name="t_7e6268cd">"Aguardando: "</string>
     <string name="t_470d0c03">Nenhum app escolhido.</string>
     <string name="t_6cdb967c">Digite primeiro o token do bot</string>
-    <string name="t_16a69772">Procurando…</string>
+    <string name="t_26643376">Verificando…</string>
     <string name="t_246063be">Chat ID</string>
+    <string name="t_02e3ef8c">"Bot confirmado: "</string>
+    <string name="t_063fc5e0">Aguardando… toque em INICIAR (START) no Telegram (até 60 s)</string>
+    <string name="t_da927aa4">Abrir meu bot</string>
+    <string name="t_d2c0aec0">Fechar</string>
     <string name="t_914ff472">Encontrado</string>
     <string name="t_c59131ad">"Chat ID "</string>
     <string name="t_2c2cdac0">" preenchido. Envie um teste."</string>
@@ -86,8 +94,6 @@
     <string name="t_757c15a0">Configurações copiadas.\n⚠ Contêm segredos como o token do bot. Não compartilhe.</string>
     <string name="t_9ae2cb2b">Importar</string>
     <string name="t_b7e23c43">Configurações importadas</string>
-    <string name="t_b7959dac">Apps para encaminhar  (★ populares)</string>
-    <string name="t_51bac044">Cancelar</string>
     <string name="t_b8315d6c">A área de transferência está vazia.</string>
     <string name="t_73b387e1">Não é um código de configuração. Copie o código que começa com \'JOYBRIDGE1:\'.</string>
     <string name="t_d37c72f7">Não foi possível ler o código de configuração.</string>
@@ -106,9 +112,9 @@
     <string name="t_12803f21">token errado — pegue um novo código</string>
     <string name="t_f2678fd3">não foi possível acessar o servidor</string>
     <string name="t_3ce656b2">Token do bot errado.</string>
-    <string name="t_d61b15f4">Outro programa está usando este bot. Crie um bot só para o Joy Bridge.</string>
     <string name="t_865e2e93">Verifique sua conexão com a internet.</string>
-    <string name="t_115e2e81">Nenhuma mensagem encontrada. Mande qualquer coisa ao seu bot no Telegram e tente de novo.</string>
+    <string name="t_0fcae5ac">Outro programa (ex.: Hermes, OpenClaw ou um servidor) está lendo este bot, então o Joy Bridge não vê sua mensagem. Crie um bot só para o Joy Bridge ou digite o chat ID.</string>
+    <string name="t_84be0787">Nenhum INICIAR em 60 segundos. Abra seu bot, toque em INICIAR (ou envie ‘oi’) e tente de novo.</string>
     <string name="t_dbc13d42">Ainda não há registros.</string>
     <string name="t_5844fa43">Pular</string>
     <string name="t_cdfc6e09">Voltar</string>
@@ -132,13 +138,11 @@
     <string name="t_740b6890">Envie /newbot</string>
     <string name="t_4198df2c">Escolha um nome e depois um usuário terminado em ‘bot’\nex.: minhacasa_alerta_bot</string>
     <string name="t_99c38573">Toque e segure o token 123456789:AA… e copie</string>
+    <string name="t_ad509afe">Volte aqui e toque em ‘Colar e verificar’</string>
     <string name="t_f195aeed">Abrir @BotFather</string>
     <string name="t_9705f9be">⚠ O token é como uma senha. Nunca compartilhe.</string>
-    <string name="t_f376632d">Cole o token\ne deixe que ele te encontre.</string>
-    <string name="t_6866c0c7">Na tela de configurações, seção ‘01 · Destino’.</string>
-    <string name="t_68c8a80c">Cole o token em ‘Token do bot’</string>
-    <string name="t_0b962d9d">No Telegram, abra seu novo bot e toque em Iniciar ou envie algo</string>
-    <string name="t_8f412d5f">Volte aqui e toque em ‘Encontrar chat ID’ → é preenchido sozinho</string>
+    <string name="t_53cb4327">Deixe seu bot\nte encontrar.</string>
+    <string name="t_4ad53e39">Dois toques: abra seu bot e deixe o Joy Bridge te encontrar.</string>
     <string name="t_ca96bc1f">Se não encontrar, repita ② e tente de novo em alguns segundos.</string>
     <string name="t_7f0c314b">Escolha quais\napps.</string>
     <string name="t_7c8e16b1">Seção ‘02 · Apps e regras’. KakaoTalk e SMS vêm ligados.</string>
@@ -153,12 +157,20 @@
     <string name="t_5cedf340">Deixe o Joy Bridge como ‘Sem restrições’, senão o celular pode adormecê-lo.</string>
     <string name="t_68f1b5b0">Um teste\ne pronto.</string>
     <string name="t_b639983f">Toque em ‘Salvar e enviar teste’ na seção ‘04 · Verificar’.</string>
-    <string name="t_45cb3322">Enviar teste</string>
-    <string name="t_9481173c">alguns segundos</string>
-    <string name="t_4a3c7d5b">Chega no Telegram ✓</string>
     <string name="t_8a1b40b2">Chegou? Está pronto. Novas conversas também vão aparecer no Telegram.</string>
     <string name="t_d9737c4e">Nada? Veja o motivo em ‘Envios recentes’.</string>
     <string name="t_4aac274c">Quer resumos de IA e rascunhos de resposta? Instale o servidor grátis (veja o GitHub).</string>
     <string name="t_d6f6fd5c">Guia de instalação do servidor</string>
     <string name="t_b84d7715">Abra isto de novo quando quiser em ‘Tutorial’, no topo das configurações.</string>
+    <string name="t_9384b4a7">Colar e verificar</string>
+    <string name="t_4b80f54c">Verifique primeiro o token do bot na página anterior.</string>
+    <string name="t_fe5e7421">No Telegram, toque em INICIAR (ou envie algo), volte e toque em ②.</string>
+    <string name="t_1cc002f1">Encontrar chat ID automaticamente</string>
+    <string name="t_f68a4602">"Salvo — chat ID "</string>
+    <string name="t_39544428">Chat ID (também dá para digitar)</string>
+    <string name="t_91c710ad">"Selecionados agora: "</string>
+    <string name="t_f9ea16fb">○ Ainda não permitido</string>
+    <string name="t_54d40567">✓ Bateria: sem restrições</string>
+    <string name="t_278dc124">○ Bateria: pode estar restrita</string>
+    <string name="t_45cb3322">Enviar teste</string>
 </resources>

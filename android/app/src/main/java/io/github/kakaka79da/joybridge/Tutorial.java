@@ -1,19 +1,26 @@
 package io.github.kakaka79da.joybridge;
 
 import android.app.Activity;
+import android.content.ClipData;
+import android.content.ClipboardManager;
+import android.content.Context;
 import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
+import android.os.PowerManager;
+import android.text.Editable;
+import android.text.TextWatcher;
 import android.provider.Settings;
 import android.view.Gravity;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Button;
+import android.widget.EditText;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
 
-/** 처음 실행 때 보여 주는 6쪽짜리 따라하기. 설정 화면 맨 위 버튼으로 다시 볼 수 있다. */
+/** 처음 실행 때 보여 주는 6쪽짜리 따라하기 — 토큰·chat ID·앱·권한·시험을 이 화면에서 바로 한다. */
 public class Tutorial extends Activity {
 
     static final int PAGES = 6;
@@ -81,6 +88,11 @@ public class Tutorial extends Activity {
 
     @Override protected void onSaveInstanceState(Bundle o) { super.onSaveInstanceState(o); o.putInt("step", step); }
 
+    @Override protected void onResume() {
+        super.onResume();
+        if (body != null && (step == 3 || step == 4)) go(step);   // 앱 선택·권한 화면에서 돌아오면 상태 갱신
+    }
+
     @Override public void onBackPressed() { if (step > 0) go(step - 1); else done(); }
 
     private void done() {
@@ -126,21 +138,21 @@ public class Tutorial extends Activity {
                 stepItem("②", L.t("/newbot 을 보냅니다", "Send /newbot"));
                 stepItem("③", L.t("봇 이름, 그다음 ‘…bot’으로 끝나는 아이디를 정합니다\n예: 우리집알림 → myhome_alert_bot", "Pick a name, then a username ending in ‘bot’\ne.g. myhome_alert_bot"));
                 stepItem("④", L.t("받은 토큰 123456789:AA… 을 길게 눌러 복사합니다", "Long-press the token 123456789:AA… and copy it"));
+                stepItem("⑤", L.t("이 화면으로 돌아와 ‘붙여넣기 · 확인’ 누르기", "Come back here and tap ‘Paste & check’"));
                 body.addView(ui.primary(L.t("@BotFather 열기", "Open @BotFather"), v -> open("https://t.me/BotFather")));
+                tokenBox();
                 note(L.t("⚠ 토큰은 비밀번호와 같습니다. 다른 사람에게 보내지 마세요.", "⚠ The token is like a password. Never share it."));
                 break;
             case 2:
-                head("02", L.t("토큰을 넣고\n나를 찾게 하기.", "Paste the token,\nlet it find you."),
-                        L.t("Joy Bridge 설정 화면의 ‘01 · 전달 방식’ 칸에서 합니다.", "In the settings screen, section ‘01 · Destination’."));
-                stepItem("①", L.t("‘봇 토큰’ 칸에 복사한 토큰을 붙여넣기", "Paste the token into ‘Bot token’"));
-                stepItem("②", L.t("텔레그램에서 방금 만든 내 봇을 열고 ‘시작’ 또는 아무 말이나 보내기", "In Telegram, open your new bot and tap Start or send anything"));
-                stepItem("③", L.t("Joy Bridge로 돌아와 ‘chat ID 찾기’ 누르기 → 숫자가 자동으로 채워짐", "Back here, tap ‘Find chat ID’ → it fills in automatically"));
-                mock(L.t("봇 토큰", "Bot token"), "123456789:AA••••••••", "Chat ID", "5012345678  ✓");
+                head("02", L.t("봇이 나를\n찾게 하기.", "Let your bot\nfind you."),
+                        L.t("버튼 두 번이면 됩니다: 봇을 열고, Joy Bridge가 나를 찾게 하세요.", "Two taps: open your bot, then let Joy Bridge find you."));
+                chatBox();
                 note(L.t("‘찾지 못함’이 뜨면 ②를 다시 하고 몇 초 뒤 눌러 보세요.", "If it can't find you, repeat ② and try again in a few seconds."));
                 break;
             case 3:
                 head("03", L.t("보낼 앱\n고르기.", "Choose which\napps."),
                         L.t("‘02 · 앱과 규칙’ 칸입니다. 처음엔 카카오톡과 문자가 켜져 있습니다.", "Section ‘02 · Apps & rules’. KakaoTalk and SMS are on by default."));
+                appsBox();
                 stepItem("①", L.t("‘앱 고르기’ → ★ 표시된 자주 쓰는 앱 중에서 체크", "‘Choose apps’ → tick the ★ popular ones"));
                 stepItem("②", L.t("제외 단어: 인증번호, (광고) 는 이미 걸러집니다", "Exclude words: verification codes and ads are already filtered"));
                 stepItem("③", L.t("포함 단어를 적으면 그 단어가 있을 때만 보냅니다\n예: 엄마,아빠,팀장", "Include words: only forward when present\ne.g. Mom,Dad,boss"));
@@ -149,6 +161,7 @@ public class Tutorial extends Activity {
             case 4:
                 head("04", L.t("권한 두 개\n허용하기.", "Allow two\npermissions."),
                         L.t("알림을 읽으려면 휴대폰의 허락이 필요합니다. 지금 바로 눌러서 할 수 있습니다.", "The phone must allow Joy Bridge to read notifications. Do it right here."));
+                permStatus();
                 body.addView(ui.primary(L.t("① 알림 접근 허용 → Joy Bridge 켜기", "① Notification access → turn on Joy Bridge"), v ->
                         startActivity(new Intent(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS))));
                 note(L.t("‘제한된 설정’이라고 막히면\n휴대폰 설정 → 애플리케이션 → Joy Bridge → 오른쪽 위 ⋮ → ‘제한된 설정 허용’ → 다시 ①",
@@ -161,13 +174,140 @@ public class Tutorial extends Activity {
             default:
                 head("05", L.t("시험 한 번,\n그리고 끝.", "One test,\nand you're done."),
                         L.t("‘04 · 확인’ 칸의 ‘저장하고 테스트 보내기’를 누르세요.", "Tap ‘Save & send a test’ in section ‘04 · Check’."));
-                flow(L.t("테스트 보내기", "Send test"), L.t("몇 초", "a few seconds"), L.t("텔레그램에 도착 ✓", "Arrives in Telegram ✓"));
+                testBox();
                 stepItem("✓", L.t("도착했다면 설정 끝. 이제 카톡이 오면 텔레그램에도 옵니다.", "If it arrived, you're set. New chats will show up in Telegram too."));
                 stepItem("?", L.t("안 오면 ‘최근 전송 기록’에서 이유를 확인하세요.", "Nothing? Check ‘Recent deliveries’ for the reason."));
                 stepItem("+", L.t("AI 요약·답장 초안까지 원하면 무료 서버를 설치하세요 (깃허브 안내).", "Want AI summaries and reply drafts? Install the free server (see GitHub)."));
                 body.addView(ui.ghost(L.t("서버 설치 안내 보기", "Server setup guide"), v -> open(MainActivity.REPO)));
                 note(L.t("이 화면은 설정 맨 위 ‘따라하기’ 버튼으로 언제든 다시 볼 수 있습니다.", "Open this again any time from ‘Tutorial’ at the top of settings."));
         }
+    }
+
+    // ── 바로 입력하는 칸 ──
+    private TextView status(String s, boolean ok) {
+        TextView t = ui.tv(s, 14, ok ? Ui.OK : Ui.RED, Ui.SANS_M);
+        t.setPadding(0, ui.dp(4), 0, ui.dp(4));
+        return t;
+    }
+
+    private void setStatus(TextView t, String s, boolean ok) { t.setText(s); t.setTextColor(ok ? Ui.OK : Ui.RED); }
+
+    /** 1쪽 — 봇 토큰 붙여넣기 · 확인 */
+    private void tokenBox() {
+        LinearLayout card = ui.card();
+        card.addView(ui.label(L.t("봇 토큰", "Bot token")));
+        EditText tok = ui.input("123456789:AA…", true, false, true);
+        tok.setText(Prefs.s(this, "tg_token"));
+        card.addView(tok);
+        String bot = Prefs.s(this, "tg_bot");
+        TextView st = status(bot.isEmpty() ? "" : "✓ " + L.t("봇 확인됨: ", "Bot confirmed: ") + bot, true);
+        card.addView(ui.primary(L.t("붙여넣기 · 확인", "Paste & check"), v -> {
+            String c = clip();
+            if (c != null && c.trim().matches("\\d{6,12}:[\\w-]{20,}")) tok.setText(c.trim());
+            String t = tok.getText().toString().trim();
+            if (t.isEmpty()) { setStatus(st, L.t("봇 토큰을 먼저 넣으세요", "Enter the bot token first"), false); return; }
+            setStatus(st, L.t("확인 중…", "Checking…"), true);
+            new Thread(() -> {
+                String r = Sender.botName(t);
+                runOnUiThread(() -> {
+                    if (r.startsWith("ERR:")) { setStatus(st, "✗ " + r.substring(4), false); return; }
+                    Prefs.put(this, "tg_token", t);
+                    Prefs.put(this, "tg_bot", r);
+                    Prefs.put(this, "tg_on", true);
+                    setStatus(st, "✓ " + L.t("봇 확인됨: ", "Bot confirmed: ") + r, true);
+                });
+            }).start();
+        }));
+        card.addView(st);
+        body.addView(card);
+    }
+
+    /** 2쪽 — 내 봇 열기 → chat ID 자동 찾기 (최대 60초) · 직접 입력 */
+    private void chatBox() {
+        String tok = Prefs.s(this, "tg_token"), bot = Prefs.s(this, "tg_bot");
+        LinearLayout card = ui.card();
+        TextView st = status("", true);
+        EditText chat = ui.input("123456789", false, false, true);
+        chat.setText(Prefs.s(this, "tg_chat"));
+        chat.addTextChangedListener(new TextWatcher() {
+            public void beforeTextChanged(CharSequence s, int a, int b, int c) { }
+            public void onTextChanged(CharSequence s, int a, int b, int c) { }
+            public void afterTextChanged(Editable e) { Prefs.put(Tutorial.this, "tg_chat", e.toString().trim()); }
+        });
+        card.addView(ui.primary("① " + L.t("내 봇 열기", "Open my bot"), v -> {
+            if (bot.isEmpty()) setStatus(st, L.t("먼저 앞 쪽에서 봇 토큰을 확인하세요.", "Check the bot token on the previous page first."), false);
+            else open(Sender.botLink(bot));
+        }));
+        card.addView(ui.small(L.t("텔레그램에서 ‘시작’(또는 아무 말)을 누른 뒤 돌아와 ②를 누르세요.", "In Telegram, tap START (or send any message), then come back and tap ②.")));
+        Button find = ui.ghost("② " + L.t("chat ID 자동으로 찾기", "Find chat ID automatically"), null);
+        find.setOnClickListener(v -> {
+            if (tok.isEmpty()) { setStatus(st, L.t("먼저 앞 쪽에서 봇 토큰을 확인하세요.", "Check the bot token on the previous page first."), false); return; }
+            find.setEnabled(false);
+            setStatus(st, L.t("기다리는 중… 텔레그램에서 ‘시작’을 누르세요 (최대 60초)", "Waiting… tap START in Telegram (up to 60 s)"), true);
+            new Thread(() -> {
+                String r = Sender.findTelegramChat(tok, 60);
+                runOnUiThread(() -> {
+                    find.setEnabled(true);
+                    if (r.startsWith("ERR:")) { setStatus(st, "✗ " + r.substring(4), false); return; }
+                    chat.setText(r);
+                    Prefs.put(this, "tg_on", true);
+                    setStatus(st, "✓ " + L.t("저장됨 — chat ID ", "Saved — chat ID ") + r, true);
+                });
+            }).start();
+        });
+        card.addView(find);
+        card.addView(st);
+        card.addView(ui.label(L.t("chat ID (직접 입력도 가능)", "Chat ID (you can also type it)")));
+        card.addView(chat);
+        body.addView(card);
+    }
+
+    /** 3쪽 — 지금 고른 앱 + 앱 고르기 */
+    private void appsBox() {
+        LinearLayout card = ui.card();
+        java.util.List<String> names = new java.util.ArrayList<>();
+        for (String p : Prefs.apps(this)) names.add(Prefs.label(this, p));
+        java.util.Collections.sort(names);
+        card.addView(ui.label(L.t("지금 선택됨: ", "Currently selected: ").trim()));
+        card.addView(ui.body(names.isEmpty() ? L.t("고른 앱이 없습니다.", "No apps chosen.") : String.join(" · ", names)));
+        card.addView(ui.primary(L.t("앱 고르기", "Choose apps"), v -> AppPicker.show(this, () -> go(step))));
+        body.addView(card);
+    }
+
+    /** 4쪽 — 권한 상태 (돌아오면 자동 갱신) */
+    private void permStatus() {
+        String en = Settings.Secure.getString(getContentResolver(), "enabled_notification_listeners");
+        boolean n = en != null && en.contains(getPackageName());
+        PowerManager pm = (PowerManager) getSystemService(Context.POWER_SERVICE);
+        boolean bat = pm != null && pm.isIgnoringBatteryOptimizations(getPackageName());
+        LinearLayout card = ui.card();
+        card.addView(status(n ? "✓ " + L.t("알림 접근 허용됨", "Notification access granted") : L.t("○ 아직 허용 안 됨", "○ Not allowed yet"), n));
+        card.addView(status(bat ? L.t("✓ 배터리: 제한 없음", "✓ Battery: unrestricted") : L.t("○ 배터리: 제한될 수 있음", "○ Battery: may be restricted"), bat));
+        body.addView(card);
+    }
+
+    /** 5쪽 — 테스트 보내기 · 결과 */
+    private void testBox() {
+        LinearLayout card = ui.card();
+        TextView st = status("", true);
+        Button b = ui.primary(L.t("테스트 보내기", "Send test"), null);
+        b.setOnClickListener(v -> {
+            b.setEnabled(false);
+            setStatus(st, L.t("보내는 중…", "Sending…"), true);
+            new Thread(() -> {
+                String r = Sender.test(getApplicationContext());
+                runOnUiThread(() -> { b.setEnabled(true); setStatus(st, r, r.contains("✓") && !r.contains("✗")); });
+            }).start();
+        });
+        card.addView(b);
+        card.addView(st);
+        body.addView(card);
+    }
+
+    private String clip() {
+        ClipboardManager cm = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
+        ClipData d = cm == null ? null : cm.getPrimaryClip();
+        return d != null && d.getItemCount() > 0 && d.getItemAt(0).getText() != null ? d.getItemAt(0).getText().toString() : null;
     }
 
     // ── 조각 ──
