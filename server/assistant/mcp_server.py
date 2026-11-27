@@ -61,7 +61,7 @@ def call_tool(name: str, args: dict) -> tuple[str, bool]:
             return out, False
         if name == "joy_send":
             plan = actions.confirm_and_send(str(args["number"]), str(args["code"]))
-            return f"발송 완료: {plan['to']} / {plan['subject']}", False
+            return plan.get('note') or f"발송 완료: {plan['to']} / {plan['subject']}", False
         return f"알 수 없는 도구: {name}", True
     except Exception as e:
         return f"오류: {e}", True

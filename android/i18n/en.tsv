@@ -25,6 +25,8 @@ t_0433f811	Install the server on your own computer and AI will summarize and dra
 t_047b5eae	Paste setup code
 t_b02795fb	Server URLs (one per line, tried in order)
 t_9ef68e3f	Token
+t_1b084a80	Send replies
+t_b5090c1e	Replies you approve in Telegram (with the confirmation code) are sent from this phone through the notification’s Reply box. The notification must still be on the phone; the result comes back in Telegram.
 t_154e1e32	What to send
 t_0c59106c	Apps & rules
 t_192cacf9	Choose apps
@@ -112,6 +114,8 @@ t_3ce656b2	Wrong bot token.
 t_865e2e93	Check your internet connection.
 t_0fcae5ac	Another program (e.g. Hermes, OpenClaw or a server) is reading this bot, so Joy Bridge can't see your message. Make a new bot just for Joy Bridge, or type the chat ID yourself.
 t_84be0787	No START found within 60 seconds. Open your bot, tap START (or send ‘hi’), then try again.
+t_3c69e9e4	Reply
+t_91e8c881	reply sent
 t_dbc13d42	No records yet.
 t_5844fa43	Skip
 t_cdfc6e09	Back

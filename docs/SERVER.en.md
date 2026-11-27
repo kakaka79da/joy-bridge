@@ -91,7 +91,20 @@ Agent: sent
 - The confirmation code goes **directly to your Telegram**; the AI agent never sees it.
 - Only a hash is stored · **3 wrong tries cancel the draft** · **expires in 30 min** · single use.
 - No drafts or sends to `noreply` addresses.
-- SMS and chat apps are never sent automatically (draft only).
+- KakaoTalk, SMS and Slack replies go out only through **messenger replies** (below).
+
+### Messenger replies (KakaoTalk · SMS · Slack — app 3.4+)
+
+- When the app forwards a notification it remembers that notification's **Reply box** (in phone memory only, up to 300).
+- After you approve a reply with the code, it is queued on the server (`phone_outbox`); the app polls `GET /replies` every 30 s and sends it through the Reply box. ✅/❌ results come back in Telegram.
+- The notification must still be on the phone. If it was read elsewhere or dismissed, the reply fails and Telegram shows the text to copy.
+- Jobs not handled within 15 minutes are cancelled, so nothing goes out at an unexpected time.
+- Slack: set `SLACK_USER_TOKEN` in `.env` to send via the official API even after the notification is gone (also used as a fallback).
+- Toggle in the app: Joy Bridge server → **Send replies**.
+
+### Short-chat filter
+
+KakaoTalk/SMS messages of 1–2 short lines (≤ 80 chars) get no reply drafts and go into the twice-daily digest, unless they mention requests, schedules, meetings, deadlines, money or urgency, or the AI marks them urgent. Tune with `CHAT_SHORT_LINES` and `CHAT_SHORT_CHARS`.
 
 ## 5. AI agents (Hermes · OpenClaw · MCP)
 

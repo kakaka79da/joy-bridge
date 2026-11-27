@@ -126,7 +126,8 @@ def buttons_for(row):
     if HERMES_MODE:      # 버튼 신호는 Hermes가 받으므로 표시하지 않는다
         return None
     num = row["num"]
-    if row["source"] in MAIL_SOURCES:
+    from . import phone_reply
+    if row["source"] in MAIL_SOURCES or phone_reply.can_reply(row):
         rows = []
         if _drafts(row):
             rows.append([("✉️ 1안으로 답장", f"d:{num}:0"), ("✉️ 2안으로 답장", f"d:{num}:1")])
@@ -203,6 +204,6 @@ def format_preview(row: sqlite3.Row, plan: dict, body: str) -> str:
 def format_copy(row: sqlite3.Row, body: str) -> str:
     return "\n".join([
         f"💬 <b>답장 문장</b>  #{row['num']}  ({esc(row['sender'])[:40]})",
-        "문자·카톡은 자동 발송이 안 됩니다. 아래를 길게 눌러 복사해서 보내세요.",
+        "이 메시지는 답장 칸 정보가 없어 자동으로 보낼 수 없습니다. 아래를 길게 눌러 복사해서 보내세요.",
         "", f"<code>{esc(body)}</code>", "",
         "<i>고치려면 이 메시지에 답장으로 지시를 적으세요.</i>"])

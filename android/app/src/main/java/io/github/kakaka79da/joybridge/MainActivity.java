@@ -35,7 +35,7 @@ public class MainActivity extends Activity {
 
     private Ui ui;
     private TextView status, appsLine;
-    private Switch master, tgOn, whOn, srvOn, quietOn;
+    private Switch master, tgOn, whOn, srvOn, quietOn, srvReply;
     private LinearLayout whFields, svFields;
     private boolean loading;
     private EditText tgToken, tgChat, whUrl, whHeaders, whBody, srvUrls, srvToken, exclude, include, qStart, qEnd;
@@ -126,6 +126,10 @@ public class MainActivity extends Activity {
         svFields.addView(ui.label(L.t("토큰", "Token")));
         srvToken = ui.input("", true, false, false);
         svFields.addView(srvToken);
+        srvReply = ui.toggle(L.t("답장 보내기", "Send replies"));
+        svFields.addView(srvReply);
+        svFields.addView(ui.small(L.t("텔레그램에서 확인 코드로 승인한 카톡·문자·슬랙 답장을 이 폰이 그 알림의 ‘답장’ 칸으로 대신 보냅니다. 알림이 폰에 남아 있어야 하며, 결과는 텔레그램으로 옵니다.",
+                "Replies you approve in Telegram (with the confirmation code) are sent from this phone through the notification’s Reply box. The notification must still be on the phone; the result comes back in Telegram.")));
         page.addView(sv);
 
         // ── 02 앱과 규칙 ──
@@ -237,12 +241,13 @@ public class MainActivity extends Activity {
         srvOn.setChecked(Prefs.b(this, "srv_on"));
         srvUrls.setText(Prefs.s(this, "srv_urls"));
         srvToken.setText(Prefs.s(this, "srv_token"));
+        srvReply.setChecked(Prefs.p(this).getBoolean("srv_reply", true));
         exclude.setText(Prefs.s(this, "exclude", "인증번호,(광고),verification code"));
         include.setText(Prefs.s(this, "include"));
         quietOn.setChecked(Prefs.b(this, "quiet_on"));
         qStart.setText(String.valueOf(Prefs.i(this, "quiet_start", 23)));
         qEnd.setText(String.valueOf(Prefs.i(this, "quiet_end", 7)));
-        for (Switch s : new Switch[]{tgOn, whOn, srvOn, quietOn})
+        for (Switch s : new Switch[]{tgOn, whOn, srvOn, quietOn, srvReply})
             s.setOnCheckedChangeListener((v, on) -> { if (loading) return; save(); refresh(); });
         loading = false;
     }
@@ -258,6 +263,7 @@ public class MainActivity extends Activity {
         Prefs.put(this, "srv_on", srvOn.isChecked());
         Prefs.put(this, "srv_urls", srvUrls.getText().toString());
         Prefs.put(this, "srv_token", srvToken.getText().toString());
+        Prefs.put(this, "srv_reply", srvReply.isChecked());
         Prefs.put(this, "exclude", exclude.getText().toString());
         Prefs.put(this, "include", include.getText().toString());
         Prefs.put(this, "quiet_on", quietOn.isChecked());

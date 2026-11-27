@@ -28,6 +28,8 @@
     <string name="t_047b5eae">貼上設定碼</string>
     <string name="t_b02795fb">伺服器網址（每行一個，由上往下嘗試）</string>
     <string name="t_9ef68e3f">權杖</string>
+    <string name="t_1b084a80">傳送回覆</string>
+    <string name="t_b5090c1e">在 Telegram 以確認碼核准的 KakaoTalk、簡訊、Slack 回覆，會由這支手機透過通知的「回覆」欄代為傳送。通知必須仍在手機上，結果會傳到 Telegram。</string>
     <string name="t_154e1e32">傳送什麼</string>
     <string name="t_0c59106c">應用程式與規則</string>
     <string name="t_192cacf9">選擇應用程式</string>
@@ -115,6 +117,8 @@
     <string name="t_865e2e93">請檢查網路連線。</string>
     <string name="t_0fcae5ac">其他程式（Hermes、OpenClaw 或伺服器等）正在讀取這個機器人的訊息，所以找不到。請專門為 Joy Bridge 新建一個機器人，或直接輸入 chat ID。</string>
     <string name="t_84be0787">60 秒內沒有收到「開始」。請開啟機器人，點「開始」（或傳送「你好」）後再試。</string>
+    <string name="t_3c69e9e4">回覆</string>
+    <string name="t_91e8c881">已傳送回覆</string>
     <string name="t_dbc13d42">尚無紀錄。</string>
     <string name="t_5844fa43">略過</string>
     <string name="t_cdfc6e09">上一步</string>

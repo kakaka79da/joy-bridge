@@ -13,7 +13,7 @@ import json
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
-from . import brain, db, mailer
+from . import brain, db, mailer, phone_reply
 from .config import TIMEZONE
 
 PENDING_TTL_MIN = 30
@@ -51,6 +51,10 @@ def make_pending(row, body: str) -> dict:
     """발송 대기 생성. 반환: {sendable, token, code, plan, body}. 발송하지 않음.
     code 는 호출한 쪽에만 돌려준다 — 에이전트 경로에서는 화면에 출력하지 말 것."""
     if not mailer.can_send(row["source"]):
+        if phone_reply.can_reply(row):          # 카톡·문자·슬랙 → 휴대폰 알림의 답장 칸으로
+            plan = phone_reply.plan(row)
+            token, code = db.save_pending(row["id"], body, plan)
+            return {"sendable": True, "token": token, "code": code, "plan": plan, "body": body}
         return {"sendable": False, "token": None, "code": None, "plan": None, "body": body}
     plan = mailer.plan_reply(row)
     token, code = db.save_pending(row["id"], body, plan)
@@ -67,6 +71,14 @@ def _check_alive(p) -> None:
         raise RuntimeError("30분이 지나 만료됐습니다. 초안을 다시 만들어 주세요.")
 
 
+def _deliver(plan: dict, claimed) -> None:
+    """메일은 SMTP, 메신저는 휴대폰 답장 칸(또는 슬랙 API)."""
+    if plan.get("channel") == "phone":
+        phone_reply.dispatch(claimed["mail_id"], plan, claimed["body"])
+    else:
+        mailer.send(plan, claimed["body"])
+
+
 def send_token(token: str) -> dict:
     """버튼 방식 발송 (사람이 누른 버튼의 token)."""
     p = db.get_pending(token)
@@ -78,7 +90,7 @@ def send_token(token: str) -> dict:
         raise RuntimeError("이미 발송 중이거나 처리됐습니다.")
     plan = json.loads(claimed["plan_json"] or "{}")
     try:
-        mailer.send(plan, claimed["body"])
+        _deliver(plan, claimed)
     except Exception:
         db.set_pending(token, "failed")
         raise

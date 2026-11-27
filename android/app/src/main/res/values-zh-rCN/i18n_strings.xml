@@ -28,6 +28,8 @@
     <string name="t_047b5eae">粘贴设置码</string>
     <string name="t_b02795fb">服务器地址（每行一个，从上往下尝试）</string>
     <string name="t_9ef68e3f">令牌</string>
+    <string name="t_1b084a80">发送回复</string>
+    <string name="t_b5090c1e">在 Telegram 用确认码批准的 KakaoTalk、短信、Slack 回复，会由这台手机通过通知的“回复”栏代为发送。通知必须仍在手机上，结果会发到 Telegram。</string>
     <string name="t_154e1e32">发送什么</string>
     <string name="t_0c59106c">应用与规则</string>
     <string name="t_192cacf9">选择应用</string>
@@ -115,6 +117,8 @@
     <string name="t_865e2e93">请检查网络连接。</string>
     <string name="t_0fcae5ac">其他程序（Hermes、OpenClaw 或服务器等）正在读取这个机器人的消息，所以找不到。请专门为 Joy Bridge 新建一个机器人，或直接输入 chat ID。</string>
     <string name="t_84be0787">60 秒内没有收到“开始”。请打开机器人，点“开始”（或发送“你好”）后再试。</string>
+    <string name="t_3c69e9e4">回复</string>
+    <string name="t_91e8c881">已发送回复</string>
     <string name="t_dbc13d42">暂无记录。</string>
     <string name="t_5844fa43">跳过</string>
     <string name="t_cdfc6e09">上一步</string>

@@ -180,3 +180,7 @@ t_91c710ad	Selecionados agora:
 t_f9ea16fb	○ Ainda não permitido
 t_54d40567	✓ Bateria: sem restrições
 t_278dc124	○ Bateria: pode estar restrita
+t_1b084a80	Enviar respostas
+t_b5090c1e	Respostas de KakaoTalk, SMS ou Slack aprovadas no Telegram (com o código) são enviadas por este celular pelo campo “Responder” da notificação. A notificação precisa ainda estar no celular; o resultado chega no Telegram.
+t_3c69e9e4	Resposta
+t_91e8c881	resposta enviada

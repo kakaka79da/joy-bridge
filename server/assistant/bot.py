@@ -127,7 +127,7 @@ def on_callback(cb: dict) -> None:
                 notifier.send(f"❌ 발송 실패: {esc(str(e)[:250])}", reply_to=msg_id)
                 return
             notifier.edit(msg_id, esc((msg.get("text") or "")[:3000])
-                          + f"\n\n✅ 발송 완료 → {esc(plan.get('to'))}")
+                          + (f"\n\n📱 {esc(plan['note'])}" if plan.get('note') else f"\n\n✅ 발송 완료 → {esc(plan.get('to'))}"))
 
         elif kind == "x":                     # x:<token>  취소
             actions.cancel_token(rest)

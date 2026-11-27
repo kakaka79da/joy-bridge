@@ -28,6 +28,8 @@
     <string name="t_047b5eae">הדבק קוד הגדרה</string>
     <string name="t_b02795fb">כתובות השרת (אחת בכל שורה, לפי הסדר)</string>
     <string name="t_9ef68e3f">אסימון</string>
+    <string name="t_1b084a80">שליחת תשובות</string>
+    <string name="t_b5090c1e">תשובות ל-KakaoTalk, ‏SMS או Slack שאישרת ב-Telegram (בקוד האישור) נשלחות מהטלפון הזה דרך שדה «השב» בהתראה. ההתראה צריכה להישאר בטלפון; התוצאה מגיעה ב-Telegram.</string>
     <string name="t_154e1e32">מה לשלוח</string>
     <string name="t_0c59106c">אפליקציות וכללים</string>
     <string name="t_192cacf9">בחר אפליקציות</string>
@@ -115,6 +117,8 @@
     <string name="t_865e2e93">בדוק את חיבור האינטרנט.</string>
     <string name="t_0fcae5ac">תוכנה אחרת (למשל Hermes, ‏OpenClaw או שרת) קוראת את הבוט הזה, ולכן Joy Bridge לא רואה את ההודעה שלך. צור בוט חדש רק בשביל Joy Bridge, או הקלד את ה-chat ID בעצמך.</string>
     <string name="t_84be0787">לא התקבל «התחל» תוך 60 שניות. פתח את הבוט, הקש «התחל» (או שלח «היי») ונסה שוב.</string>
+    <string name="t_3c69e9e4">תשובה</string>
+    <string name="t_91e8c881">התשובה נשלחה</string>
     <string name="t_dbc13d42">עדיין אין רשומות.</string>
     <string name="t_5844fa43">דלג</string>
     <string name="t_cdfc6e09">הקודם</string>

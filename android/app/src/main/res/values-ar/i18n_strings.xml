@@ -28,6 +28,8 @@
     <string name="t_047b5eae">لصق رمز الإعداد</string>
     <string name="t_b02795fb">عناوين الخادم (واحد في كل سطر، بالترتيب)</string>
     <string name="t_9ef68e3f">الرمز</string>
+    <string name="t_1b084a80">إرسال الردود</string>
+    <string name="t_b5090c1e">الردود على KakaoTalk أو الرسائل أو Slack التي توافق عليها في Telegram (برمز التأكيد) يرسلها هذا الهاتف عبر خانة «رد» في الإشعار. يجب أن يبقى الإشعار على الهاتف، وتصلك النتيجة في Telegram.</string>
     <string name="t_154e1e32">ماذا نرسل</string>
     <string name="t_0c59106c">التطبيقات والقواعد</string>
     <string name="t_192cacf9">اختيار التطبيقات</string>
@@ -115,6 +117,8 @@
     <string name="t_865e2e93">تحقّق من اتصالك بالإنترنت.</string>
     <string name="t_0fcae5ac">برنامج آخر (مثل Hermes أو OpenClaw أو خادم) يقرأ رسائل هذا البوت، لذا لا يرى Joy Bridge رسالتك. أنشئ بوتًا جديدًا خاصًا بـ Joy Bridge أو اكتب chat ID بنفسك.</string>
     <string name="t_84be0787">لم يصل «ابدأ» خلال 60 ثانية. افتح بوتك واضغط «ابدأ» (أو أرسل «مرحبا») ثم حاول مجددًا.</string>
+    <string name="t_3c69e9e4">رد</string>
+    <string name="t_91e8c881">أُرسل الرد</string>
     <string name="t_dbc13d42">لا توجد سجلات بعد.</string>
     <string name="t_5844fa43">تخطٍّ</string>
     <string name="t_cdfc6e09">السابق</string>

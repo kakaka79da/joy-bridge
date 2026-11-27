@@ -28,6 +28,8 @@
     <string name="t_047b5eae">Setup-Code einfügen</string>
     <string name="t_b02795fb">Server-URLs (eine pro Zeile, der Reihe nach)</string>
     <string name="t_9ef68e3f">Token</string>
+    <string name="t_1b084a80">Antworten senden</string>
+    <string name="t_b5090c1e">In Telegram (mit Code) freigegebene Antworten für KakaoTalk, SMS oder Slack sendet dieses Handy über das „Antworten“-Feld der Benachrichtigung. Die Benachrichtigung muss noch da sein; das Ergebnis kommt in Telegram.</string>
     <string name="t_154e1e32">Was senden</string>
     <string name="t_0c59106c">Apps &amp; Regeln</string>
     <string name="t_192cacf9">Apps auswählen</string>
@@ -115,6 +117,8 @@
     <string name="t_865e2e93">Prüfe deine Internetverbindung.</string>
     <string name="t_0fcae5ac">Ein anderes Programm (z. B. Hermes, OpenClaw oder ein Server) liest diesen Bot, daher sieht Joy Bridge deine Nachricht nicht. Erstelle einen eigenen Bot nur für Joy Bridge oder gib die Chat-ID selbst ein.</string>
     <string name="t_84be0787">Innerhalb von 60 Sekunden kam kein STARTEN. Öffne deinen Bot, tippe STARTEN (oder schreib ‚hallo‘) und versuche es erneut.</string>
+    <string name="t_3c69e9e4">Antwort</string>
+    <string name="t_91e8c881">Antwort gesendet</string>
     <string name="t_dbc13d42">Noch keine Einträge.</string>
     <string name="t_5844fa43">Überspringen</string>
     <string name="t_cdfc6e09">Zurück</string>

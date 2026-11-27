@@ -97,7 +97,7 @@ def main() -> int:
             _p(out); return 0
         if args.cmd == "send":
             plan = actions.confirm_and_send(args.num, args.code)
-            _p(f"발송 완료: {plan['to']} / {plan['subject']}"); return 0
+            _p(plan.get('note') or f"발송 완료: {plan['to']} / {plan['subject']}"); return 0
     except Exception as e:
         _p(f"오류: {e}")
         return 1

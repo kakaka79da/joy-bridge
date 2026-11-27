@@ -28,6 +28,8 @@
     <string name="t_047b5eae">Dán mã cài đặt</string>
     <string name="t_b02795fb">URL máy chủ (mỗi dòng một cái, thử theo thứ tự)</string>
     <string name="t_9ef68e3f">Token</string>
+    <string name="t_1b084a80">Gửi trả lời</string>
+    <string name="t_b5090c1e">Các câu trả lời KakaoTalk, SMS, Slack bạn duyệt trong Telegram (bằng mã xác nhận) sẽ được điện thoại này gửi qua ô “Trả lời” của thông báo. Thông báo phải còn trên điện thoại; kết quả gửi về Telegram.</string>
     <string name="t_154e1e32">Gửi gì</string>
     <string name="t_0c59106c">Ứng dụng &amp; quy tắc</string>
     <string name="t_192cacf9">Chọn ứng dụng</string>
@@ -115,6 +117,8 @@
     <string name="t_865e2e93">Hãy kiểm tra kết nối internet.</string>
     <string name="t_0fcae5ac">Một chương trình khác (vd: Hermes, OpenClaw hoặc máy chủ) đang đọc bot này nên Joy Bridge không thấy tin nhắn của bạn. Hãy tạo bot mới chỉ cho Joy Bridge, hoặc tự nhập chat ID.</string>
     <string name="t_84be0787">Không nhận được BẮT ĐẦU trong 60 giây. Mở bot, chạm BẮT ĐẦU (hoặc gửi ‘chào’) rồi thử lại.</string>
+    <string name="t_3c69e9e4">Trả lời</string>
+    <string name="t_91e8c881">đã gửi trả lời</string>
     <string name="t_dbc13d42">Chưa có bản ghi nào.</string>
     <string name="t_5844fa43">Bỏ qua</string>
     <string name="t_cdfc6e09">Quay lại</string>

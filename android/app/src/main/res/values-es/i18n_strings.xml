@@ -28,6 +28,8 @@
     <string name="t_047b5eae">Pegar código de configuración</string>
     <string name="t_b02795fb">URLs del servidor (una por línea, en orden)</string>
     <string name="t_9ef68e3f">Token</string>
+    <string name="t_1b084a80">Enviar respuestas</string>
+    <string name="t_b5090c1e">Las respuestas de KakaoTalk, SMS o Slack que apruebes en Telegram (con el código) se envían desde este teléfono por el cuadro «Responder» de la notificación. La notificación debe seguir en el teléfono; el resultado llega a Telegram.</string>
     <string name="t_154e1e32">Qué enviar</string>
     <string name="t_0c59106c">Apps y reglas</string>
     <string name="t_192cacf9">Elegir apps</string>
@@ -115,6 +117,8 @@
     <string name="t_865e2e93">Comprueba tu conexión a internet.</string>
     <string name="t_0fcae5ac">Otro programa (p. ej. Hermes, OpenClaw o un servidor) está leyendo este bot, así que Joy Bridge no ve tu mensaje. Crea un bot nuevo solo para Joy Bridge o escribe el chat ID tú mismo.</string>
     <string name="t_84be0787">No llegó INICIAR en 60 segundos. Abre tu bot, toca INICIAR (o envía ‘hola’) y vuelve a intentarlo.</string>
+    <string name="t_3c69e9e4">Respuesta</string>
+    <string name="t_91e8c881">respuesta enviada</string>
     <string name="t_dbc13d42">Aún no hay registros.</string>
     <string name="t_5844fa43">Omitir</string>
     <string name="t_cdfc6e09">Atrás</string>

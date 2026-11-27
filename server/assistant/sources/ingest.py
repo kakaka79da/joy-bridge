@@ -43,6 +43,7 @@ class Notification(BaseModel):
     text: str = Field(..., max_length=20000)
     app: str | None = Field(None, max_length=200, description="안드로이드 패키지 이름 (선택)")
     posted_at: str | None = None
+    reply_ref: str | None = Field(None, max_length=64, description="휴대폰 알림 답장 칸 번호 (앱 3.4+)")
 
 
 def _fingerprint(n: Notification) -> str:
@@ -91,4 +92,32 @@ def notify(n: Notification, x_token: str = Header(default="")) -> dict[str, str]
         body=n.text.strip(),
         received_at=n.posted_at or datetime.now(timezone.utc).isoformat(),
     )
+    if n.reply_ref:
+        from .. import phone_reply
+        phone_reply.set_ref(f"{source}:{_fingerprint(n)}", n.reply_ref)
     return {"status": "stored" if created else "duplicate"}
+
+
+class ReplyResult(BaseModel):
+    ok: bool
+    error: str = Field("", max_length=300)
+
+
+def _auth(x_token: str) -> None:
+    if not INGEST_TOKEN or not hmac.compare_digest(x_token.encode(), INGEST_TOKEN.encode()):
+        raise HTTPException(status_code=401, detail="unauthorized")
+
+
+@app.get("/replies")
+def replies(x_token: str = Header(default="")) -> dict:
+    """휴대폰 앱이 30초마다 가져가는 승인된 답장 (확인 코드를 통과한 것만 있음)."""
+    _auth(x_token)
+    from .. import phone_reply
+    return {"jobs": phone_reply.claim()}
+
+
+@app.post("/replies/{job_id}")
+def reply_result(job_id: int, r: ReplyResult, x_token: str = Header(default="")) -> dict:
+    _auth(x_token)
+    from .. import phone_reply
+    return {"status": "ok" if phone_reply.result(job_id, r.ok, r.error) else "unknown"}

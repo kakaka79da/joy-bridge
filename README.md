@@ -87,6 +87,8 @@ bash install.sh          # 질문에 답하면 끝 — 마지막에 휴대폰용
 - 지원: 라즈베리파이 OS · Ubuntu/Debian · macOS · Docker
 - AI: Gemini(무료 키) 또는 **내 컴퓨터의 로컬 LLM**(Ollama 등 OpenAI 호환). 로컬은 **4B 이상** 모델을 권장합니다 (1~2B는 답장 품질이 낮음).
 - **메일 발송은 절대 자동으로 하지 않습니다.** 사람이 확인 코드를 직접 말해야만 보냅니다.
+- **카톡·문자·슬랙 답장도** 같은 확인 코드로 승인하면, 휴대폰 앱이 그 알림의 '답장' 칸으로 대신 보냅니다 (앱 3.4+).
+- 1~2줄 짧은 잡담은 예상 답변 없이 묶음 소식으로 — 중요한 메시지만 바로 알림.
 
 자세한 설치 · 도커 · Hermes/OpenClaw/MCP 연결 · 보안 구조 → **[docs/SERVER.md](docs/SERVER.md)** · [English](docs/SERVER.en.md)
 
@@ -132,7 +134,7 @@ cd android && ./gradlew assembleRelease     # JDK 17 필요
 **Joy Bridge** (app in 14 languages, incl. right-to-left Arabic and Hebrew) forwards Android notifications (KakaoTalk, SMS, Telegram, LINE, WhatsApp, Slack…) to **Telegram**, any **webhook**, or your own **Joy Bridge server** — free, no ads, no time limits.
 
 - **App only:** install the APK from [Releases](https://github.com/kakaka79da/joy-bridge/releases/latest), follow the built-in 5-minute tutorial (create a bot with @BotFather → paste token → find chat ID → choose apps → allow notification access → send a test).
-- **AI server (optional):** `cd server && bash install.sh` on a Raspberry Pi, Linux, macOS or Docker. It collects mail (IMAP) and phone notifications, classifies them, extracts schedules and drafts replies with Gemini or a local LLM (4B+ recommended). Works with **Hermes, OpenClaw and MCP** agents. Mail is **never** sent without a one-time code that only the human receives. See [docs/SERVER.en.md](docs/SERVER.en.md).
+- **AI server (optional):** `cd server && bash install.sh` on a Raspberry Pi, Linux, macOS or Docker. It collects mail (IMAP) and phone notifications, classifies them, extracts schedules and drafts replies with Gemini or a local LLM (4B+ recommended). Works with **Hermes, OpenClaw and MCP** agents. Mail is **never** sent without a one-time code that only the human receives; approved KakaoTalk/SMS/Slack replies are sent by the phone through the notification's Reply box (app 3.4+). See [docs/SERVER.en.md](docs/SERVER.en.md).
 - **iPhone:** iOS can't read other apps' notifications (no KakaoTalk), but Shortcuts automations can forward Messages and Mail — see [apple/README.en.md](apple/README.en.md).
 - **Privacy:** nothing is sent to the developer. See [PRIVACY.md](PRIVACY.md).
 

@@ -7,7 +7,7 @@ import time
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-from . import brain, db, notifier
+from . import brain, db, phone_reply, notifier
 from .config import ENABLE_OUTLOOK, NEWS_DIGEST_HOURS, POLL_INTERVAL_SEC, TIMEZONE
 
 logging.basicConfig(level=logging.INFO, stream=sys.stdout,
@@ -47,6 +47,7 @@ def analyze() -> int:
             result = brain.analyze(source=row["source"], sender=row["sender"] or "",
                                    subject=row["subject"] or "", body=row["body"] or "",
                                    today=today)
+            result = phone_reply.triage(row, result)   # 짧은 메신저 잡담은 초안·즉시 알림 없이
             db.save_analysis(row["id"], result)
             done += 1
             log.info("분석 #%s → %s", row["num"], result.get("category"))
@@ -90,6 +91,7 @@ def main() -> None:
         try:
             collect()
             analyze()
+            phone_reply.expire()
             push()
         except Exception as e:
             log.exception("루프 오류: %s", e)

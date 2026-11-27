@@ -28,6 +28,8 @@
     <string name="t_047b5eae">설정 코드 붙여넣기</string>
     <string name="t_b02795fb">서버 주소 (한 줄에 하나, 위에서부터 시도)</string>
     <string name="t_9ef68e3f">토큰</string>
+    <string name="t_1b084a80">답장 보내기</string>
+    <string name="t_b5090c1e">텔레그램에서 확인 코드로 승인한 카톡·문자·슬랙 답장을 이 폰이 그 알림의 ‘답장’ 칸으로 대신 보냅니다. 알림이 폰에 남아 있어야 하며, 결과는 텔레그램으로 옵니다.</string>
     <string name="t_154e1e32">무엇을 보낼까요</string>
     <string name="t_0c59106c">앱과 규칙</string>
     <string name="t_192cacf9">앱 고르기</string>
@@ -115,6 +117,8 @@
     <string name="t_865e2e93">인터넷 연결을 확인하세요.</string>
     <string name="t_0fcae5ac">다른 프로그램(Hermes·OpenClaw·서버 등)이 이 봇의 메시지를 먼저 읽고 있어 찾을 수 없습니다. Joy Bridge 전용 봇을 새로 만들거나 chat ID를 직접 입력하세요.</string>
     <string name="t_84be0787">60초 안에 ‘시작’이 오지 않았습니다. 봇을 열고 ‘시작’(또는 ‘안녕’)을 보낸 뒤 다시 눌러 보세요.</string>
+    <string name="t_3c69e9e4">답장</string>
+    <string name="t_91e8c881">답장 보냄</string>
     <string name="t_dbc13d42">아직 기록이 없습니다.</string>
     <string name="t_5844fa43">건너뛰기</string>
     <string name="t_cdfc6e09">이전</string>

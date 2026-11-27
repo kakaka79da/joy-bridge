@@ -172,6 +172,7 @@ final class Sender {
         String src = ev.optString("source");
         p.put("title", "kakao".equals(src) ? "카카오톡" : "sms".equals(src) ? "문자" : ev.optString("app_name"));
         p.put("text", ev.optString("text"));
+        if (!ev.optString("reply_ref").isEmpty()) p.put("reply_ref", ev.optString("reply_ref"));
         p.put("posted_at", new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ssXXX", Locale.ROOT).format(new Date(ev.optLong("time"))));
         int last = -1;
         for (String u : Prefs.serverUrls(c)) {
@@ -275,6 +276,14 @@ final class Sender {
         } catch (Exception ignored) { }
     }
 
+    /** 폰이 대신 보낸 답장 결과를 전송 기록에 남긴다 */
+    static void logReply(Context c, String text, String err) {
+        try {
+            JSONObject ev = new JSONObject().put("app_name", "↩ " + L.t("답장", "Reply")).put("sender", "").put("text", text);
+            log(c, ev, SV, new R(err == null, false, err == null ? L.t("답장 보냄", "reply sent") : err));
+        } catch (Exception ignored) { }
+    }
+
     static String logText(Context c) {
         try {
             JSONArray a = new JSONArray(Prefs.s(c, "log", "[]"));
@@ -316,6 +325,7 @@ final class Sender {
         boolean ok() { return code >= 200 && code < 300; }
 
         static Http get(String url) { return call("GET", url, null, null, null); }
+        static Http get(String url, String headers) { return call("GET", url, null, null, headers); }
         static Http post(String url, String body, String ctype, String headers) { return call("POST", url, body, ctype, headers); }
 
         private static Http call(String method, String url, String body, String ctype, String headers) {

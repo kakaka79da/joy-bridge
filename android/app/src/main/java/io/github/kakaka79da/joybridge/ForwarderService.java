@@ -28,10 +28,33 @@ public class ForwarderService extends NotificationListenerService {
         @Override protected boolean removeEldestEntry(Map.Entry<String, Long> e) { return size() > 300; }
     };
 
+    /** 30초마다 서버에서 승인된 답장을 가져와 보낸다 (서버 연결 + '답장 보내기'가 켜졌을 때만) */
+    private static final long POLL_MS = 30_000L;
+    private final android.os.Handler handler = new android.os.Handler(android.os.Looper.getMainLooper());
+    private final Runnable tick = new Runnable() {
+        @Override public void run() {
+            if (Replies.enabled(ForwarderService.this)) worker.submit(() -> Replies.poll(getApplicationContext()));
+            handler.postDelayed(this, POLL_MS);
+        }
+    };
+
     @Override
     public void onCreate() {
         super.onCreate();
         L.init(this);
+    }
+
+    @Override
+    public void onListenerConnected() {
+        super.onListenerConnected();
+        handler.removeCallbacks(tick);
+        handler.postDelayed(tick, 5_000L);
+    }
+
+    @Override
+    public void onListenerDisconnected() {
+        handler.removeCallbacks(tick);
+        super.onListenerDisconnected();
     }
 
     @Override
@@ -53,6 +76,7 @@ public class ForwarderService extends NotificationListenerService {
         if (text.isEmpty()) text = str(e.getCharSequence(Notification.EXTRA_BIG_TEXT));
         if (text.isEmpty()) text = str(e.getCharSequence(Notification.EXTRA_TEXT));
         if (text.isEmpty()) return;
+        if (ReplyStore.isEcho(pkg, text)) return;                  // 방금 이 앱이 보낸 답장
 
         String lower = (title + " " + text).toLowerCase(Locale.ROOT);
         for (String w : Prefs.excludeWords(this)) if (lower.contains(w)) return;
@@ -73,6 +97,8 @@ public class ForwarderService extends NotificationListenerService {
         }
 
         JSONObject ev = Sender.event(this, pkg, sender, text, sbn.getPostTime());
+        String ref = ReplyStore.put(pkg, n);                       // 답장 칸이 있으면 번호를 붙여 서버로
+        if (ref != null) try { ev.put("reply_ref", ref); } catch (Exception ignored) { }
         worker.submit(() -> Sender.dispatch(getApplicationContext(), ev));
     }
 
@@ -88,6 +114,7 @@ public class ForwarderService extends NotificationListenerService {
 
     @Override
     public void onDestroy() {
+        handler.removeCallbacks(tick);
         worker.shutdown();
         super.onDestroy();
     }

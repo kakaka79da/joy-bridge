@@ -28,6 +28,8 @@
     <string name="t_047b5eae">Tempel kode pengaturan</string>
     <string name="t_b02795fb">URL server (satu per baris, dicoba berurutan)</string>
     <string name="t_9ef68e3f">Token</string>
+    <string name="t_1b084a80">Kirim balasan</string>
+    <string name="t_b5090c1e">Balasan KakaoTalk, SMS, atau Slack yang Anda setujui di Telegram (dengan kode) dikirim dari ponsel ini lewat kolom “Balas” pada notifikasi. Notifikasi harus masih ada di ponsel; hasilnya dikirim ke Telegram.</string>
     <string name="t_154e1e32">Apa yang dikirim</string>
     <string name="t_0c59106c">Aplikasi &amp; aturan</string>
     <string name="t_192cacf9">Pilih aplikasi</string>
@@ -115,6 +117,8 @@
     <string name="t_865e2e93">Periksa koneksi internet Anda.</string>
     <string name="t_0fcae5ac">Program lain (mis. Hermes, OpenClaw, atau server) sedang membaca bot ini, jadi Joy Bridge tidak bisa melihat pesan Anda. Buat bot baru khusus Joy Bridge, atau ketik chat ID sendiri.</string>
     <string name="t_84be0787">Tidak ada MULAI dalam 60 detik. Buka bot Anda, ketuk MULAI (atau kirim ‘halo’), lalu coba lagi.</string>
+    <string name="t_3c69e9e4">Balasan</string>
+    <string name="t_91e8c881">balasan terkirim</string>
     <string name="t_dbc13d42">Belum ada catatan.</string>
     <string name="t_5844fa43">Lewati</string>
     <string name="t_cdfc6e09">Kembali</string>

@@ -28,6 +28,8 @@
     <string name="t_047b5eae">Вставить код настройки</string>
     <string name="t_b02795fb">Адреса сервера (по одному в строке, по порядку)</string>
     <string name="t_9ef68e3f">Токен</string>
+    <string name="t_1b084a80">Отправлять ответы</string>
+    <string name="t_b5090c1e">Ответы в KakaoTalk, SMS или Slack, одобренные в Telegram (кодом), отправляются с этого телефона через поле «Ответить» уведомления. Уведомление должно оставаться на телефоне; результат придёт в Telegram.</string>
     <string name="t_154e1e32">Что отправлять</string>
     <string name="t_0c59106c">Приложения и правила</string>
     <string name="t_192cacf9">Выбрать приложения</string>
@@ -115,6 +117,8 @@
     <string name="t_865e2e93">Проверьте подключение к интернету.</string>
     <string name="t_0fcae5ac">Другая программа (Hermes, OpenClaw или сервер) уже читает этого бота, поэтому Joy Bridge не видит ваше сообщение. Создайте отдельного бота для Joy Bridge или введите chat ID вручную.</string>
     <string name="t_84be0787">За 60 секунд «Запустить» не пришло. Откройте бота, нажмите «Запустить» (или напишите «привет») и попробуйте снова.</string>
+    <string name="t_3c69e9e4">Ответ</string>
+    <string name="t_91e8c881">ответ отправлен</string>
     <string name="t_dbc13d42">Записей пока нет.</string>
     <string name="t_5844fa43">Пропустить</string>
     <string name="t_cdfc6e09">Назад</string>

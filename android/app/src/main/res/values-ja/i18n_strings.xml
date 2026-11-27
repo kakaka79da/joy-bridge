@@ -28,6 +28,8 @@
     <string name="t_047b5eae">設定コードを貼り付け</string>
     <string name="t_b02795fb">サーバーURL（1行に1つ、上から順に試行）</string>
     <string name="t_9ef68e3f">トークン</string>
+    <string name="t_1b084a80">返信を送る</string>
+    <string name="t_b5090c1e">Telegramで確認コードで承認したカカオトーク・SMS・Slackの返信を、この端末が通知の「返信」欄から代わりに送ります。通知が端末に残っている必要があり、結果はTelegramに届きます。</string>
     <string name="t_154e1e32">送るもの</string>
     <string name="t_0c59106c">アプリとルール</string>
     <string name="t_192cacf9">アプリを選ぶ</string>
@@ -115,6 +117,8 @@
     <string name="t_865e2e93">インターネット接続を確認してください。</string>
     <string name="t_0fcae5ac">別のプログラム（Hermes・OpenClaw・サーバーなど）がこのボットのメッセージを先に読んでいるため見つかりません。Joy Bridge専用のボットを新しく作るか、chat IDを直接入力してください。</string>
     <string name="t_84be0787">60秒以内に「開始」が届きませんでした。ボットを開いて「開始」（または何か）を送り、もう一度押してください。</string>
+    <string name="t_3c69e9e4">返信</string>
+    <string name="t_91e8c881">返信を送信</string>
     <string name="t_dbc13d42">まだ記録がありません。</string>
     <string name="t_5844fa43">スキップ</string>
     <string name="t_cdfc6e09">戻る</string>
